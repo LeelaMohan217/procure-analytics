@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Home, Settings, User } from 'lucide-react'
 import { Link } from 'react-router'
 import { user } from '../data/user.js'
+import Tooltip from './Tooltip.jsx'
 
 const items = [
   { label: 'Home', icon: Home, to: '/' },
@@ -48,8 +49,8 @@ export default function ProfileMenu() {
       >
         {initials}
         {user.isAdmin && (
-          <span
-            title="Admin"
+          <Tooltip
+            content="Admin"
             className="absolute bottom-0 right-0 size-2.5 rounded-full bg-purple-600 ring-2 ring-white"
           />
         )}

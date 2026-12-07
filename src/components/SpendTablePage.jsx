@@ -9,6 +9,7 @@ import FilterBar from './FilterBar.jsx'
 import LoadingOverlay from './LoadingOverlay.jsx'
 import ProjectLayout from './ProjectLayout.jsx'
 import { dateRangeField, getJson, sidebarItems } from '../data/spend.js'
+import Tooltip from './Tooltip.jsx'
 
 const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' })
 const count = new Intl.NumberFormat('en-US')
@@ -64,9 +65,9 @@ export default function SpendTablePage({ title, description, endpoint, nameKey, 
         accessorKey: nameKey,
         header: nameLabel,
         cell: ({ getValue }) => (
-          <span title={getValue()} className="block max-w-[360px] truncate font-medium text-slate-800">
+          <Tooltip content={getValue()} whenTruncated className="block max-w-[360px] truncate font-medium text-slate-800">
             {getValue()}
-          </span>
+          </Tooltip>
         ),
       },
       { accessorKey: 'spend', header: 'Spend', meta: right, cell: ({ getValue }) => <span className={num}>{money.format(getValue())}</span> },

@@ -1,3 +1,5 @@
+import Tooltip from './Tooltip.jsx'
+
 // Funnel-style ranking: one column per row, sized to its share of the largest,
 // joined to the next by a soft taper. A share pill sits on each column and the
 // value and name below it. Hovering a column dims the rest.
@@ -89,9 +91,9 @@ export default function FunnelChart({ rows, active, onActiveChange }) {
             }`}
           >
             <span className="text-xs font-medium text-slate-900 tabular-nums">{compact.format(r.value)}</span>
-            <span title={r.name} className="mt-0.5 line-clamp-2 text-[11px] leading-snug text-slate-500">
+            <Tooltip content={r.name} whenTruncated className="mt-0.5 line-clamp-2 text-[11px] leading-snug text-slate-500">
               <span className="text-slate-400">{i + 1}.</span> {r.name}
-            </span>
+            </Tooltip>
           </li>
         ))}
       </ol>

@@ -1,4 +1,5 @@
 import { Cell, Pie, PieChart, ResponsiveContainer } from 'recharts'
+import Tooltip from './Tooltip.jsx'
 
 const compact = new Intl.NumberFormat('en-US', {
   style: 'currency',
@@ -83,9 +84,13 @@ export default function DonutChart({ rows, total, active, onActiveChange }) {
             }`}
           >
             <span className="size-2.5 shrink-0 rounded-full" style={{ background: color(r, i) }} />
-            <span title={r.name} className={`min-w-0 flex-1 truncate ${r.other ? 'text-slate-500' : 'font-medium text-slate-700'}`}>
+            <Tooltip
+              content={r.name}
+              whenTruncated
+              className={`min-w-0 flex-1 truncate ${r.other ? 'text-slate-500' : 'font-medium text-slate-700'}`}
+            >
               {r.name}
-            </span>
+            </Tooltip>
             <span className="shrink-0 text-slate-900 tabular-nums">{compact.format(r.value)}</span>
             <span className="w-12 shrink-0 text-right text-slate-400 tabular-nums">{r.share}%</span>
           </li>

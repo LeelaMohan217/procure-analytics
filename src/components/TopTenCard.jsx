@@ -4,6 +4,7 @@ import { SegmentedControl, SegmentedControlItem } from '@/components/base/segmen
 import DonutChart from './DonutChart.jsx'
 import FunnelChart from './FunnelChart.jsx'
 import { fyQuarters, getJson } from '../data/spend.js'
+import Tooltip from './Tooltip.jsx'
 
 const compact = new Intl.NumberFormat('en-US', {
   style: 'currency',
@@ -137,12 +138,12 @@ export default function TopTenCard({ title, endpoint, nameKey, filters, view = '
           <li key={r[nameKey]} className="-mx-2 rounded-lg px-2 py-1.5 transition-colors hover:bg-slate-50">
             <div className="flex items-baseline gap-2.5 text-xs">
               <span className="w-4 shrink-0 text-right text-slate-400 tabular-nums">{i + 1}</span>
-              <span title={r[nameKey]} className="min-w-0 flex-1 truncate font-medium text-slate-700">
+              <Tooltip content={r[nameKey]} whenTruncated className="min-w-0 flex-1 truncate font-medium text-slate-700">
                 {r[nameKey]}
-              </span>
-              <span title={exact.format(r.spend)} className="shrink-0 text-slate-900 tabular-nums">
+              </Tooltip>
+              <Tooltip content={exact.format(r.spend)} className="shrink-0 text-slate-900 tabular-nums">
                 {compact.format(r.spend)}
-              </span>
+              </Tooltip>
               <span className="w-12 shrink-0 text-right text-slate-400 tabular-nums">{r.share_pct}%</span>
             </div>
             <div className="mt-1.5 pl-[26px] pr-[58px]">
