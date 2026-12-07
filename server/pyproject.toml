@@ -1,0 +1,11 @@
+[project]
+name = "procure-analytics-api"
+version = "0.1.0"
+description = "Spend Dashboard API: cleans USAspending data and serves totals with DuckDB"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.1",
+    "fastapi>=0.115",
+    "pandas>=2.2",
+    "uvicorn>=0.32",
+]

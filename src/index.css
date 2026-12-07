@@ -1,0 +1,63 @@
+/* BoardUI's theme reads its typeface from --font-inter (src/styles/theme.css). */
+:root {
+  --font-inter: 'Inter Variable';
+}
+
+/* Content rising into place: pages on navigation, cards on first load.
+   .stagger delays each direct child a little more than the one before. */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-fade-up {
+  animation: fade-up 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+/* Opacity only, for whole pages: a transform there would make fixed
+   overlays (loading, filter backdrop) position against the page. */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+.animate-fade-in {
+  animation: fade-in 240ms ease-out;
+}
+.stagger > * {
+  animation: fade-up 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.stagger > :nth-child(2) { animation-delay: 40ms; }
+.stagger > :nth-child(3) { animation-delay: 80ms; }
+.stagger > :nth-child(4) { animation-delay: 120ms; }
+.stagger > :nth-child(5) { animation-delay: 160ms; }
+.stagger > :nth-child(6) { animation-delay: 200ms; }
+.stagger > :nth-child(7) { animation-delay: 240ms; }
+.stagger > :nth-child(8) { animation-delay: 280ms; }
+.stagger > :nth-child(9) { animation-delay: 320ms; }
+.stagger > :nth-child(n + 10) { animation-delay: 360ms; }
+
+/* Chart shapes growing out from their own centre line (funnel columns). */
+@keyframes grow-y {
+  from {
+    transform: scaleY(0);
+  }
+}
+.animate-grow-y {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: grow-y 500ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-grow-y,
+  .animate-fade-up,
+  .animate-fade-in,
+  .stagger > * {
+    animation: none;
+  }
+}
