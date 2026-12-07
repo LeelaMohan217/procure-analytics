@@ -27,6 +27,8 @@ dist-ssr
 data/raw/*
 !data/raw/SOURCE.md
 data/clean/*
+# Small (1.3 MB) and needed by the deployed API
+!data/clean/spend.parquet
 *.duckdb
 
 # Python

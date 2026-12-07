@@ -1,0 +1,4 @@
+# Python packages for the Vercel API function (api/index.py).
+# Local development uses server/pyproject.toml with uv instead.
+duckdb==2.0.1
+fastapi==0.165.2

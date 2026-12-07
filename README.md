@@ -34,6 +34,16 @@ npm install
 npm run dev                                  # http://localhost:5173/spend
 ```
 
+### Deploy (Vercel)
+
+Import the GitHub repo at vercel.com (New Project). Vercel builds the React app with Vite and runs the API as a Python function:
+
+- `vercel.json` sends `/api/*` to `api/index.py` (which loads `server/app.py`) and every other path to the React app.
+- `requirements.txt` lists the API's Python packages for Vercel.
+- `data/clean/spend.parquet` (1.3 MB) is committed so the function can read it. Rebuild it with the cleaning script if the raw file changes.
+
+The first request after a quiet spell can take a few seconds while the function starts.
+
 ### Checks
 
 The 5 dashboard questions are in [sql/spend_queries.sql](sql/spend_queries.sql). The dashboard numbers match them to the cent:
