@@ -6,7 +6,7 @@
   ],
   "functions": {
     "api/index.py": {
-      "includeFiles": "{server/app.py,data/clean/spend.parquet}"
+      "includeFiles": "{server/app.py,server/dq.py,data/clean/spend.parquet,data/dq/**}"
     }
   }
 }

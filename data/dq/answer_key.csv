@@ -1,0 +1,291 @@
+file,row,column,problem,value,note
+dirty_1.csv,15,date,future_date,2030-11-25,
+dirty_1.csv,18,total,total_mismatch,3886.96,off by 8.47
+dirty_1.csv,50,total,total_mismatch,3189.91,off by 2.41
+dirty_1.csv,77,supplier,similar_supplier,perez inc,same company as 'Perez Inc'
+dirty_1.csv,107,item,blank, ,
+dirty_1.csv,142,unit_price,bad_price,0.00,
+dirty_1.csv,164,total,total_mismatch,20672.47,off by 27.27
+dirty_1.csv,169,total,total_mismatch,1863.44,off by 48.84
+dirty_1.csv,181,date,blank, ,
+dirty_1.csv,192,unit_price,bad_price,0.00,
+dirty_1.csv,198,supplier,similar_supplier,perez inc,same company as 'Perez Inc'
+dirty_1.csv,202,item,blank,,
+dirty_1.csv,243,unit_price,bad_price,-10.77,
+dirty_1.csv,244,unit_price,bad_price,0.00,
+dirty_1.csv,286,date,future_date,2031-03-09,
+dirty_1.csv,293,quantity,text_in_number,12 pcs,
+dirty_1.csv,299,supplier,blank, ,
+dirty_1.csv,324,quantity,blank, ,
+dirty_1.csv,344,supplier,blank, ,
+dirty_1.csv,380,unit_price,bad_price,-127.55,
+dirty_1.csv,384,total,blank,,
+dirty_1.csv,399,unit_price,bad_price,-5.51,
+dirty_1.csv,443,unit_price,bad_price,0.00,
+dirty_1.csv,449,total,total_mismatch,274.29,off by 36.69
+dirty_1.csv,474,unit_price,bad_price,-131.81,
+dirty_1.csv,489,unit_price,text_in_number,TBD,
+dirty_1.csv,494,date,bad_date,17/06/2025,
+dirty_1.csv,552,unit_price,bad_price,0.00,
+dirty_1.csv,554,total,total_mismatch,16404.69,off by 25.53
+dirty_1.csv,565,total,total_mismatch,71192.37,off by 14.97
+dirty_1.csv,568,date,bad_date,2024/13/01,
+dirty_1.csv,590,date,future_date,2030-12-25,
+dirty_1.csv,592,date,future_date,2030-11-07,
+dirty_1.csv,605,unit_price,blank, ,
+dirty_1.csv,635,date,future_date,2030-06-25,
+dirty_1.csv,646,supplier,blank, ,
+dirty_1.csv,681,,duplicate,,same as row 626
+dirty_1.csv,693,date,bad_date,10/03/2025,
+dirty_1.csv,717,,duplicate,,same as row 5
+dirty_1.csv,729,unit_price,text_in_number,12 pcs,
+dirty_1.csv,759,date,bad_date,not a date,
+dirty_1.csv,760,date,bad_date,22/04/2025,
+dirty_1.csv,767,date,bad_date,14/11/2024,
+dirty_1.csv,768,,duplicate,,same as row 132
+dirty_1.csv,810,,duplicate,,same as row 362
+dirty_1.csv,825,supplier,blank,,
+dirty_1.csv,828,date,bad_date,2025-02-30,
+dirty_1.csv,872,date,bad_date,2025/13/01,
+dirty_1.csv,875,total,text_in_number,twelve,
+dirty_1.csv,876,total,text_in_number,TBD,
+dirty_1.csv,883,date,blank, ,
+dirty_1.csv,892,supplier,similar_supplier,perez inc,same company as 'Perez Inc'
+dirty_1.csv,894,date,bad_date,"July 29, 2025",
+dirty_1.csv,906,date,bad_date,not a date,
+dirty_1.csv,915,,duplicate,,same as row 454
+dirty_1.csv,924,item,blank,,
+dirty_1.csv,947,unit_price,bad_price,-441.42,
+dirty_1.csv,962,date,bad_date,2025-02-30,
+dirty_1.csv,971,date,bad_date,2025-02-30,
+dirty_1.csv,985,unit_price,bad_price,0.00,
+dirty_2.csv,5,date,future_date,2031-05-11,
+dirty_2.csv,6,supplier,blank,,
+dirty_2.csv,9,date,future_date,2030-04-15,
+dirty_2.csv,25,date,bad_date,2025/13/01,
+dirty_2.csv,53,unit_price,bad_price,0.00,
+dirty_2.csv,59,date,future_date,2030-12-13,
+dirty_2.csv,111,supplier,blank,,
+dirty_2.csv,116,supplier,blank,,
+dirty_2.csv,118,item,blank, ,
+dirty_2.csv,120,supplier,similar_supplier,Williams & Sons,same company as 'Williams and Sons'
+dirty_2.csv,141,unit_price,bad_price,0.00,
+dirty_2.csv,158,date,bad_date,"February 02, 2025",
+dirty_2.csv,172,date,future_date,2030-08-28,
+dirty_2.csv,180,total,total_mismatch,21775.71,off by 47.21
+dirty_2.csv,218,supplier,blank,,
+dirty_2.csv,224,date,bad_date,08/10/2024,
+dirty_2.csv,226,date,future_date,2030-07-15,
+dirty_2.csv,235,total,text_in_number,abc,
+dirty_2.csv,248,supplier,similar_supplier,Williams & Sons,same company as 'Williams and Sons'
+dirty_2.csv,276,date,bad_date,10/09/2025,
+dirty_2.csv,326,unit_price,text_in_number,abc,
+dirty_2.csv,330,,duplicate,,same as row 74
+dirty_2.csv,349,total,text_in_number,twelve,
+dirty_2.csv,354,date,future_date,2031-10-24,
+dirty_2.csv,358,date,future_date,2030-12-20,
+dirty_2.csv,363,item,blank,,
+dirty_2.csv,379,,duplicate,,same as row 370
+dirty_2.csv,438,,duplicate,,same as row 24
+dirty_2.csv,444,unit_price,bad_price,-53.38,
+dirty_2.csv,459,,duplicate,,same as row 169
+dirty_2.csv,467,unit_price,bad_price,-43.11,
+dirty_2.csv,508,,duplicate,,same as row 299
+dirty_2.csv,517,total,text_in_number,twelve,
+dirty_2.csv,545,total,total_mismatch,57194.63,off by 5.03
+dirty_2.csv,561,date,future_date,2031-12-19,
+dirty_2.csv,565,date,bad_date,13/04/2025,
+dirty_2.csv,566,date,future_date,2031-06-22,
+dirty_2.csv,577,date,bad_date,2025/13/01,
+dirty_2.csv,618,total,total_mismatch,94840.56,off by 22.97
+dirty_2.csv,621,date,future_date,2031-11-09,
+dirty_2.csv,633,,duplicate,,same as row 198
+dirty_2.csv,649,unit_price,text_in_number,abc,
+dirty_2.csv,704,item,blank,,
+dirty_2.csv,732,total,text_in_number,abc,
+dirty_2.csv,740,total,text_in_number,abc,
+dirty_2.csv,741,total,total_mismatch,349.05,off by 41.55
+dirty_2.csv,782,unit_price,text_in_number,twelve,
+dirty_2.csv,805,supplier,similar_supplier,Williams & Sons,same company as 'Williams and Sons'
+dirty_2.csv,807,,duplicate,,same as row 596
+dirty_2.csv,814,date,future_date,2030-07-04,
+dirty_2.csv,843,,duplicate,,same as row 182
+dirty_2.csv,853,,duplicate,,same as row 678
+dirty_2.csv,855,,duplicate,,same as row 728
+dirty_2.csv,857,unit_price,bad_price,-368.88,
+dirty_2.csv,867,,duplicate,,same as row 119
+dirty_2.csv,912,total,total_mismatch,1728.52,off by 9.61
+dirty_2.csv,927,,duplicate,,same as row 246
+dirty_2.csv,953,unit_price,bad_price,0.00,
+dirty_3.csv,23,supplier,similar_supplier,Perez Inc.,same company as 'Perez Inc'
+dirty_3.csv,26,item,blank, ,
+dirty_3.csv,44,quantity,text_in_number,12 pcs,
+dirty_3.csv,50,unit_price,bad_price,0.00,
+dirty_3.csv,60,unit_price,bad_price,-293.29,
+dirty_3.csv,66,unit_price,bad_price,-36.11,
+dirty_3.csv,80,date,future_date,2031-09-17,
+dirty_3.csv,117,unit_price,bad_price,-131.27,
+dirty_3.csv,119,,duplicate,,same as row 108
+dirty_3.csv,128,unit_price,bad_price,0.00,
+dirty_3.csv,166,unit_price,bad_price,0.00,
+dirty_3.csv,194,unit_price,text_in_number,N/A,
+dirty_3.csv,200,date,future_date,2031-06-07,
+dirty_3.csv,201,date,bad_date,"August 17, 2025",
+dirty_3.csv,202,total,text_in_number,N/A,
+dirty_3.csv,221,date,bad_date,"February 14, 2025",
+dirty_3.csv,222,date,bad_date,2025/13/01,
+dirty_3.csv,254,,duplicate,,same as row 93
+dirty_3.csv,260,unit_price,text_in_number,N/A,
+dirty_3.csv,281,date,bad_date,2024-02-30,
+dirty_3.csv,285,total,total_mismatch,1701.94,off by 24.42
+dirty_3.csv,302,,duplicate,,same as row 174
+dirty_3.csv,380,,duplicate,,same as row 313
+dirty_3.csv,384,date,future_date,2030-07-18,
+dirty_3.csv,393,total,total_mismatch,33648.66,off by 41.90
+dirty_3.csv,406,unit_price,blank, ,
+dirty_3.csv,446,date,bad_date,not a date,
+dirty_3.csv,552,quantity,text_in_number,abc,
+dirty_3.csv,580,total,text_in_number,twelve,
+dirty_3.csv,586,,duplicate,,same as row 223
+dirty_3.csv,626,,duplicate,,same as row 71
+dirty_3.csv,631,unit_price,bad_price,0.00,
+dirty_3.csv,634,date,bad_date,2025-02-30,
+dirty_3.csv,636,supplier,similar_supplier,Perez Inc.,same company as 'Perez Inc'
+dirty_3.csv,655,unit_price,bad_price,-116.09,
+dirty_3.csv,656,date,bad_date,not a date,
+dirty_3.csv,664,unit_price,text_in_number,abc,
+dirty_3.csv,674,,duplicate,,same as row 645
+dirty_3.csv,720,,duplicate,,same as row 345
+dirty_3.csv,724,total,total_mismatch,14350.40,off by 42.56
+dirty_3.csv,725,unit_price,bad_price,0.00,
+dirty_3.csv,740,supplier,similar_supplier,Perez Inc.,same company as 'Perez Inc'
+dirty_3.csv,758,unit_price,bad_price,0.00,
+dirty_3.csv,764,,duplicate,,same as row 573
+dirty_3.csv,766,,duplicate,,same as row 401
+dirty_3.csv,787,,duplicate,,same as row 770
+dirty_3.csv,811,quantity,blank,,
+dirty_3.csv,836,unit_price,bad_price,-7.71,
+dirty_3.csv,842,total,text_in_number,N/A,
+dirty_3.csv,845,,duplicate,,same as row 7
+dirty_3.csv,894,total,total_mismatch,6778.01,off by 17.36
+dirty_3.csv,908,date,bad_date,not a date,
+dirty_3.csv,919,total,text_in_number,N/A,
+dirty_3.csv,973,quantity,text_in_number,12 pcs,
+dirty_3.csv,978,unit_price,bad_price,0.00,
+dirty_3.csv,994,quantity,blank, ,
+dirty_3.csv,998,date,future_date,2030-02-16,
+dirty_4.csv,2,date,bad_date,2025-02-30,
+dirty_4.csv,89,date,future_date,2030-12-28,
+dirty_4.csv,121,item,blank,,
+dirty_4.csv,140,unit_price,text_in_number,abc,
+dirty_4.csv,189,total,text_in_number,twelve,
+dirty_4.csv,205,unit_price,bad_price,-656.66,
+dirty_4.csv,213,total,total_mismatch,1550.74,off by 25.30
+dirty_4.csv,246,date,future_date,2030-12-11,
+dirty_4.csv,258,date,future_date,2031-12-18,
+dirty_4.csv,259,date,future_date,2031-11-25,
+dirty_4.csv,263,total,blank, ,
+dirty_4.csv,266,total,total_mismatch,131658.00,off by 14.72
+dirty_4.csv,287,,duplicate,,same as row 99
+dirty_4.csv,295,date,bad_date,2025/13/01,
+dirty_4.csv,322,date,future_date,2030-01-24,
+dirty_4.csv,358,date,future_date,2031-10-03,
+dirty_4.csv,371,total,total_mismatch,96361.05,off by 12.20
+dirty_4.csv,373,unit_price,bad_price,0.00,
+dirty_4.csv,386,date,future_date,2031-05-24,
+dirty_4.csv,392,total,text_in_number,12 pcs,
+dirty_4.csv,431,date,future_date,2030-05-04,
+dirty_4.csv,458,item,blank,,
+dirty_4.csv,467,date,bad_date,07/07/2025,
+dirty_4.csv,471,date,bad_date,13/03/2025,
+dirty_4.csv,512,,duplicate,,same as row 329
+dirty_4.csv,534,unit_price,bad_price,0.00,
+dirty_4.csv,535,total,text_in_number,abc,
+dirty_4.csv,542,,duplicate,,same as row 464
+dirty_4.csv,550,date,future_date,2031-02-18,
+dirty_4.csv,560,date,bad_date,2025-02-30,
+dirty_4.csv,563,unit_price,text_in_number,N/A,
+dirty_4.csv,637,total,total_mismatch,1822.42,off by 30.74
+dirty_4.csv,645,total,blank,,
+dirty_4.csv,657,supplier,similar_supplier,Arnold Ltd.,same company as 'Arnold Ltd'
+dirty_4.csv,688,item,blank, ,
+dirty_4.csv,691,unit_price,bad_price,-382.92,
+dirty_4.csv,698,,duplicate,,same as row 199
+dirty_4.csv,701,unit_price,text_in_number,N/A,
+dirty_4.csv,726,date,bad_date,2025/13/01,
+dirty_4.csv,728,,duplicate,,same as row 21
+dirty_4.csv,770,date,future_date,2031-03-17,
+dirty_4.csv,797,total,total_mismatch,10102.45,off by 22.60
+dirty_4.csv,802,,duplicate,,same as row 186
+dirty_4.csv,813,,duplicate,,same as row 203
+dirty_4.csv,828,unit_price,text_in_number,12 pcs,
+dirty_4.csv,847,total,blank,,
+dirty_4.csv,853,unit_price,blank,,
+dirty_4.csv,856,item,blank, ,
+dirty_4.csv,866,,duplicate,,same as row 685
+dirty_4.csv,881,supplier,similar_supplier,Arnold Ltd.,same company as 'Arnold Ltd'
+dirty_4.csv,913,date,future_date,2030-12-24,
+dirty_4.csv,929,quantity,text_in_number,12 pcs,
+dirty_4.csv,936,quantity,text_in_number,N/A,
+dirty_4.csv,954,,duplicate,,same as row 774
+dirty_4.csv,969,total,total_mismatch,14392.09,off by 2.49
+dirty_4.csv,970,unit_price,text_in_number,TBD,
+dirty_4.csv,976,unit_price,bad_price,-175.66,
+dirty_4.csv,987,supplier,similar_supplier,Arnold Ltd.,same company as 'Arnold Ltd'
+dirty_4.csv,996,quantity,text_in_number,TBD,
+dirty_5.csv,3,date,blank, ,
+dirty_5.csv,5,date,future_date,2030-06-22,
+dirty_5.csv,23,unit_price,blank, ,
+dirty_5.csv,31,date,bad_date,2024-02-30,
+dirty_5.csv,44,date,future_date,2031-09-14,
+dirty_5.csv,111,date,bad_date,2025/13/01,
+dirty_5.csv,113,quantity,text_in_number,12 pcs,
+dirty_5.csv,139,date,bad_date,2025/13/01,
+dirty_5.csv,154,date,future_date,2031-09-09,
+dirty_5.csv,190,date,future_date,2030-07-26,
+dirty_5.csv,233,total,total_mismatch,6410.87,off by 48.02
+dirty_5.csv,240,total,total_mismatch,23169.14,off by 22.22
+dirty_5.csv,242,date,future_date,2030-03-25,
+dirty_5.csv,255,supplier,similar_supplier,williams and sons,same company as 'Williams and Sons'
+dirty_5.csv,264,date,future_date,2031-03-25,
+dirty_5.csv,267,supplier,similar_supplier,williams and sons,same company as 'Williams and Sons'
+dirty_5.csv,289,supplier,similar_supplier,williams and sons,same company as 'Williams and Sons'
+dirty_5.csv,315,total,blank, ,
+dirty_5.csv,326,unit_price,bad_price,0.00,
+dirty_5.csv,328,unit_price,text_in_number,twelve,
+dirty_5.csv,355,item,blank,,
+dirty_5.csv,365,date,bad_date,not a date,
+dirty_5.csv,380,date,blank,,
+dirty_5.csv,411,unit_price,bad_price,-42.85,
+dirty_5.csv,452,,duplicate,,same as row 134
+dirty_5.csv,453,unit_price,bad_price,0.00,
+dirty_5.csv,479,,duplicate,,same as row 475
+dirty_5.csv,498,date,bad_date,not a date,
+dirty_5.csv,545,date,bad_date,30/05/2025,
+dirty_5.csv,573,quantity,text_in_number,N/A,
+dirty_5.csv,591,unit_price,text_in_number,twelve,
+dirty_5.csv,598,total,total_mismatch,61.99,off by 42.84
+dirty_5.csv,605,item,blank,,
+dirty_5.csv,636,date,future_date,2031-06-10,
+dirty_5.csv,652,date,bad_date,not a date,
+dirty_5.csv,670,total,blank, ,
+dirty_5.csv,674,,duplicate,,same as row 488
+dirty_5.csv,677,date,future_date,2031-10-04,
+dirty_5.csv,687,total,text_in_number,TBD,
+dirty_5.csv,708,date,bad_date,"May 06, 2025",
+dirty_5.csv,728,date,bad_date,23/02/2025,
+dirty_5.csv,736,total,total_mismatch,3961.50,off by 20.22
+dirty_5.csv,752,,duplicate,,same as row 717
+dirty_5.csv,761,supplier,blank,,
+dirty_5.csv,764,item,blank, ,
+dirty_5.csv,777,date,bad_date,22/11/2024,
+dirty_5.csv,779,total,text_in_number,abc,
+dirty_5.csv,781,total,text_in_number,N/A,
+dirty_5.csv,801,date,bad_date,20/05/2025,
+dirty_5.csv,811,date,blank, ,
+dirty_5.csv,859,supplier,blank, ,
+dirty_5.csv,907,date,bad_date,2025/13/01,
+dirty_5.csv,914,unit_price,bad_price,0.00,
+dirty_5.csv,930,date,future_date,2030-03-09,
+dirty_5.csv,931,quantity,text_in_number,N/A,
+dirty_5.csv,963,unit_price,blank,,

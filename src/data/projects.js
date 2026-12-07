@@ -16,7 +16,8 @@ export const projects = [
   {
     name: 'Data Quality Checker',
     icon: ShieldCheck,
-    status: 'Coming soon',
+    status: 'Live',
+    path: '/data-quality',
     description: 'Find blanks, duplicates and wrong totals in purchase files.',
   },
   {

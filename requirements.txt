@@ -2,3 +2,6 @@
 # Local development uses server/pyproject.toml with uv instead.
 duckdb==2.0.1
 fastapi==0.165.2
+openpyxl==3.1.5
+pandas==3.1.2
+python-multipart==0.0.34

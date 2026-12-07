@@ -21,12 +21,17 @@ from typing import Annotated
 from fastapi import FastAPI, Query
 from pydantic import BaseModel
 
+import dq
+
 DATA = Path(__file__).resolve().parent.parent / "data" / "clean" / "spend.parquet"
 
 # Optional repeatable query parameter, e.g. ?supplier=A&supplier=B
 Filter = Annotated[list[str] | None, Query()]
 
-app = FastAPI(title="Procure Analytics - Spend Dashboard API")
+app = FastAPI(title="Procure Analytics API")
+
+# Project 2: Data Quality Checker (/api/dq/*)
+app.include_router(dq.router)
 
 
 def connect():

@@ -1,0 +1,1001 @@
+date,supplier,item,quantity,unit_price,total
+2025-02-30,"Henderson, Ramirez and Lewis",Cleaning supplies,29,13.58,393.82
+2025-09-12,Morales-Jones,Hard hat,36,33.41,1202.76
+2025-05-05,Doyle Ltd,Air filter,140,26.52,3712.80
+2025-06-16,"Reid, Ferguson and Sanchez",Copy paper (box),24,31.72,761.28
+2025-08-29,Perez Inc,Copy paper (box),144,31.38,4518.72
+2025-07-29,Garcia-James,Lab reagent (1L),108,65.27,7049.16
+2024-12-21,Perez Inc,Field notebook,2,12.35,24.70
+2025-01-19,"Walter, Edwards and Rios",Office chair,88,220.03,19362.64
+2024-11-19,Dudley Group,Monitor 27in,27,202.26,5461.02
+2024-10-23,Morales-Jones,Printer,89,482.05,42902.45
+2025-04-12,"Mcclain, Miller and Henderson",Water sampling kit,138,106.84,14743.92
+2025-08-13,Dudley Group,Lab reagent (1L),76,162.70,12365.20
+2024-10-24,"Watts, Robinson and Nguyen",Hi-vis vest,50,14.45,722.50
+2024-11-10,"Henderson, Ramirez and Lewis",Hard hat,198,22.23,4401.54
+2025-05-21,Gray-Mayo,Printer,26,359.07,9335.82
+2025-03-31,Blake and Sons,Printer,94,239.46,22509.24
+2025-09-15,Gray-Mayo,Cleaning supplies,69,56.21,3878.49
+2025-07-01,Morales-Jones,Toner cartridge,156,110.80,17284.80
+2025-02-16,Gray-Mayo,Hard hat,42,26.56,1115.52
+2025-03-16,"Walter, Edwards and Rios",Network switch,143,369.34,52815.62
+2024-10-17,Blair PLC,Field notebook,15,6.52,97.80
+2025-07-18,Perez Inc,Office chair,69,143.83,9924.27
+2025-04-21,Gray-Mayo,Monitor 27in,55,337.31,18552.05
+2025-02-04,Morales-Jones,Water sampling kit,37,131.35,4859.95
+2025-07-27,"Mcclure, Ward and Lee",Lab reagent (1L),138,72.04,9941.52
+2025-01-21,"Guzman, Hoffman and Baldwin",Air filter,150,49.96,7494.00
+2024-10-25,Davis and Sons,Lab reagent (1L),127,44.55,5657.85
+2025-09-14,"Mcclure, Ward and Lee",Safety gloves (pair),161,3.12,502.32
+2025-08-02,Williams and Sons,Hi-vis vest,17,10.62,180.54
+2024-10-06,"Watts, Robinson and Nguyen",Lab reagent (1L),65,185.37,12049.05
+2025-07-02,"Walter, Edwards and Rios",Network switch,30,683.56,20506.80
+2024-11-27,Abbott-Munoz,Laptop,197,1387.11,273260.67
+2025-02-12,James Group,Office chair,41,283.34,11616.94
+2024-11-24,Gray-Mayo,Field notebook,46,9.58,440.68
+2025-01-10,"Guzman, Hoffman and Baldwin",Laptop,164,1233.81,202344.84
+2025-06-29,"Rodriguez, Figueroa and Sanchez",Monitor 27in,196,218.77,42878.92
+2024-11-27,Dudley Group,Hi-vis vest,83,11.86,984.38
+2025-02-01,"Adams, Zuniga and Wong",Air filter,79,37.96,2998.84
+2024-11-05,"Walter, Edwards and Rios",Toner cartridge,22,118.55,2608.10
+2025-09-03,Galloway-Wyatt,Lab reagent (1L),197,50.12,9873.64
+2025-08-07,"Mcclure, Ward and Lee",Lab reagent (1L),43,72.41,3113.63
+2025-09-19,Blake and Sons,Hard hat,139,33.88,4709.32
+2025-09-09,Gray-Mayo,Network switch,80,491.31,39304.80
+2025-05-20,Davis and Sons,Monitor 27in,113,395.91,44737.83
+2024-10-11,"Adams, Zuniga and Wong",Hard hat,58,16.60,962.80
+2024-10-04,"Mcclain, Miller and Henderson",Lab reagent (1L),59,124.15,7324.85
+2024-11-04,Doyle Ltd,Network switch,162,260.03,42124.86
+2025-01-30,Garcia-James,Printer,85,188.97,16062.45
+2024-12-07,Morales-Jones,Cleaning supplies,125,25.50,3187.50
+2025-02-02,Galloway-Wyatt,Air filter,147,63.22,9293.34
+2024-11-19,"Watts, Robinson and Nguyen",Field notebook,105,6.09,639.45
+2025-05-28,Morales-Jones,Office chair,91,272.49,24796.59
+2025-08-27,Davis and Sons,Copy paper (box),173,39.11,6766.03
+2024-11-25,"Henderson, Ramirez and Lewis",Copy paper (box),104,40.38,4199.52
+2024-12-11,"Mcclure, Ward and Lee",Hard hat,49,28.41,1392.09
+2024-11-08,Williams and Sons,Safety gloves (pair),72,5.24,377.28
+2025-08-30,"Flowers, Martin and Kelly",Field notebook,141,5.08,716.28
+2025-01-30,"Gardner, Robinson and Lawrence",Printer,4,682.95,2731.80
+2025-04-24,Doyle Ltd,Office chair,125,293.29,36661.25
+2025-04-18,Garcia-James,Safety gloves (pair),98,2.02,197.96
+2025-09-22,Morales-Jones,Air filter,117,41.39,4842.63
+2025-06-07,"Guzman, Hoffman and Baldwin",Field notebook,143,11.28,1613.04
+2024-10-30,"Adams, Zuniga and Wong",Hard hat,76,20.44,1553.44
+2025-03-10,Doyle Ltd,Network switch,139,261.45,36341.55
+2025-06-29,"Gardner, Robinson and Lawrence",Copy paper (box),150,36.11,5416.50
+2025-01-04,"Mcclain, Miller and Henderson",Copy paper (box),131,29.36,3846.16
+2025-01-29,Arnold Ltd,Hi-vis vest,18,14.10,253.80
+2025-08-01,Doyle Ltd,Toner cartridge,146,79.70,11636.20
+2025-07-26,"Adams, Zuniga and Wong",Hi-vis vest,21,11.03,231.63
+2025-01-13,"Watts, Robinson and Nguyen",Lab reagent (1L),81,179.55,14543.55
+2025-04-21,"Guzman, Hoffman and Baldwin",Network switch,81,382.31,30967.11
+2025-03-11,"Walter, Edwards and Rios",Cleaning supplies,166,30.90,5129.40
+2025-08-15,"Adams, Zuniga and Wong",Air filter,19,20.70,393.30
+2025-06-17,Garcia-James,Toner cartridge,19,103.01,1957.19
+2025-02-03,Dudley Group,Safety gloves (pair),90,8.17,735.30
+2025-07-06,Perez Inc,Laptop,41,1153.91,47310.31
+2025-08-31,James Group,Laptop,157,1781.43,279684.51
+2025-03-03,"Watts, Robinson and Nguyen",Copy paper (box),171,41.89,7163.19
+2024-11-24,Morales-Jones,Toner cartridge,35,81.16,2840.60
+2025-08-06,Blake and Sons,Lab reagent (1L),40,73.58,2943.20
+2025-08-21,Garcia-James,Network switch,88,358.45,31543.60
+2024-10-27,"Mcclain, Miller and Henderson",Lab reagent (1L),126,70.18,8842.68
+2024-10-23,"Rodriguez, Figueroa and Sanchez",Cleaning supplies,109,64.25,7003.25
+2025-02-12,"Gardner, Robinson and Lawrence",Monitor 27in,198,211.40,41857.20
+2025-05-07,"Flowers, Martin and Kelly",Network switch,114,595.14,67845.96
+2025-09-19,"Guzman, Hoffman and Baldwin",Copy paper (box),29,29.28,849.12
+2025-07-26,"Flowers, Martin and Kelly",Lab reagent (1L),10,163.54,1635.40
+2030-12-28,Dudley Group,Safety gloves (pair),111,2.89,320.79
+2025-01-16,"Watts, Robinson and Nguyen",Air filter,11,87.42,961.62
+2025-07-14,"Mcclure, Ward and Lee",Hard hat,171,17.57,3004.47
+2025-01-30,"Gardner, Robinson and Lawrence",Hi-vis vest,192,7.85,1507.20
+2024-10-13,"Gardner, Robinson and Lawrence",Field notebook,46,13.70,630.20
+2025-04-29,"Watts, Robinson and Nguyen",Network switch,86,752.02,64673.72
+2025-02-14,"Gardner, Robinson and Lawrence",Printer,189,595.91,112626.99
+2024-10-20,Galloway-Wyatt,Field notebook,180,5.19,934.20
+2025-05-24,Dudley Group,Hard hat,52,35.41,1841.32
+2025-09-03,Blake and Sons,Laptop,59,906.36,53475.24
+2024-11-05,"Walter, Edwards and Rios",Office chair,85,220.30,18725.50
+2025-04-23,"Watts, Robinson and Nguyen",Laptop,90,1387.70,124893.00
+2024-10-15,Davis and Sons,Printer,138,332.13,45833.94
+2025-02-13,Doyle Ltd,Air filter,67,33.39,2237.13
+2025-03-10,"Mcclure, Ward and Lee",Toner cartridge,153,94.77,14499.81
+2025-07-23,Blake and Sons,Hi-vis vest,131,7.39,968.09
+2024-10-01,James Group,Laptop,12,1465.10,17581.20
+2025-09-09,Blake and Sons,Air filter,138,71.51,9868.38
+2025-09-06,Blair PLC,Monitor 27in,111,196.79,21843.69
+2024-12-03,Morales-Jones,Hi-vis vest,81,13.96,1130.76
+2025-09-07,"Mcclure, Ward and Lee",Air filter,77,58.03,4468.31
+2025-07-11,"Guzman, Hoffman and Baldwin",Monitor 27in,104,347.33,36122.32
+2025-04-13,"Watts, Robinson and Nguyen",Hard hat,108,31.62,3414.96
+2025-03-04,Arnold Ltd,Network switch,45,638.55,28734.75
+2025-01-16,"Mcclure, Ward and Lee",Lab reagent (1L),1,78.62,78.62
+2025-03-14,Williams and Sons,Field notebook,149,10.67,1589.83
+2025-06-19,Galloway-Wyatt,Water sampling kit,114,203.23,23168.22
+2024-11-13,Abbott-Munoz,Field notebook,189,5.87,1109.43
+2025-03-21,"Mcclain, Miller and Henderson",Lab reagent (1L),170,131.27,22315.90
+2025-03-08,"Henderson, Ramirez and Lewis",Printer,193,279.18,53881.74
+2024-10-24,"Henderson, Ramirez and Lewis",Field notebook,51,5.62,286.62
+2024-11-07,Williams and Sons,Water sampling kit,157,233.70,36690.90
+2025-09-22,Arnold Ltd,,162,327.24,53012.88
+2025-09-01,Perez Inc,Water sampling kit,103,127.70,13153.10
+2024-11-24,"Walter, Edwards and Rios",Copy paper (box),193,42.63,8227.59
+2025-09-22,James Group,Office chair,57,183.32,10449.24
+2024-12-02,Williams and Sons,Water sampling kit,13,182.55,2373.15
+2025-07-14,"Reid, Ferguson and Sanchez",Safety gloves (pair),119,6.67,793.73
+2025-08-10,Morales-Jones,Monitor 27in,194,393.94,76424.36
+2025-07-08,Williams and Sons,Air filter,130,52.01,6761.30
+2025-06-01,Williams and Sons,Air filter,41,75.77,3106.57
+2025-08-23,Garcia-James,Laptop,193,934.33,180325.69
+2025-08-17,"Henderson, Ramirez and Lewis",Field notebook,200,9.73,1946.00
+2025-02-24,"Henderson, Ramirez and Lewis",Laptop,113,739.11,83519.43
+2025-07-04,"Mcclain, Miller and Henderson",Laptop,86,1017.67,87519.62
+2025-09-21,"Guzman, Hoffman and Baldwin",Safety gloves (pair),39,3.62,141.18
+2025-04-27,Blair PLC,Network switch,55,263.68,14502.40
+2025-01-14,"Mcclure, Ward and Lee",Lab reagent (1L),120,96.52,11582.40
+2025-09-22,"Rodriguez, Figueroa and Sanchez",Office chair,198,330.27,65393.46
+2025-06-02,"Rodriguez, Figueroa and Sanchez",Printer,196,466.63,91459.48
+2025-05-03,"Flowers, Martin and Kelly",Monitor 27in,77,360.83,27783.91
+2025-08-05,"Henderson, Ramirez and Lewis",Network switch,189,abc,111768.93
+2025-06-06,"Rodriguez, Figueroa and Sanchez",Water sampling kit,57,132.76,7567.32
+2025-04-26,Morales-Jones,Office chair,87,360.79,31388.73
+2025-08-15,"Flowers, Martin and Kelly",Safety gloves (pair),120,8.44,1012.80
+2025-09-05,"Rodriguez, Figueroa and Sanchez",Copy paper (box),101,38.06,3844.06
+2025-05-25,"Gardner, Robinson and Lawrence",Toner cartridge,165,94.29,15557.85
+2025-01-17,Williams and Sons,Copy paper (box),67,34.44,2307.48
+2025-04-13,Garcia-James,Monitor 27in,87,362.70,31554.90
+2024-11-11,Galloway-Wyatt,Field notebook,108,6.77,731.16
+2025-03-29,"Henderson, Ramirez and Lewis",Copy paper (box),192,37.17,7136.64
+2025-08-30,Doyle Ltd,Cleaning supplies,18,61.22,1101.96
+2025-01-11,"Rodriguez, Figueroa and Sanchez",Field notebook,8,14.45,115.60
+2025-05-31,"Watts, Robinson and Nguyen",Hi-vis vest,40,8.86,354.40
+2025-05-27,Perez Inc,Toner cartridge,145,135.82,19693.90
+2025-08-07,"Reid, Ferguson and Sanchez",Laptop,197,1074.23,211623.31
+2024-12-23,Abbott-Munoz,Network switch,184,297.88,54809.92
+2025-03-09,"Adams, Zuniga and Wong",Toner cartridge,149,62.05,9245.45
+2025-01-10,"Mcclain, Miller and Henderson",Cleaning supplies,97,36.99,3588.03
+2025-02-02,Davis and Sons,Hi-vis vest,177,15.97,2826.69
+2025-09-16,"Reid, Ferguson and Sanchez",Network switch,198,425.08,84165.84
+2025-07-17,Doyle Ltd,Field notebook,31,12.76,395.56
+2025-04-08,"Mcclain, Miller and Henderson",Monitor 27in,137,282.81,38744.97
+2025-05-04,Galloway-Wyatt,Lab reagent (1L),166,84.60,14043.60
+2025-08-22,Williams and Sons,Toner cartridge,111,136.86,15191.46
+2025-06-25,Gray-Mayo,Network switch,40,516.13,20645.20
+2025-07-03,"Walter, Edwards and Rios",Laptop,158,1579.43,249549.94
+2025-07-31,Garcia-James,Water sampling kit,120,161.23,19347.60
+2024-11-14,Garcia-James,Monitor 27in,63,379.38,23900.94
+2025-05-26,"Adams, Zuniga and Wong",Air filter,116,38.29,4441.64
+2024-10-15,Galloway-Wyatt,Hi-vis vest,172,10.55,1814.60
+2025-01-17,Dudley Group,Printer,84,250.01,21000.84
+2025-08-02,Perez Inc,Field notebook,67,7.74,518.58
+2025-06-22,Blake and Sons,Air filter,71,61.68,4379.28
+2025-06-08,"Flowers, Martin and Kelly",Toner cartridge,62,117.61,7291.82
+2025-08-27,Perez Inc,Field notebook,62,11.60,719.20
+2024-11-17,Abbott-Munoz,Water sampling kit,115,223.76,25732.40
+2025-03-06,"Watts, Robinson and Nguyen",Hard hat,104,32.29,3358.16
+2025-06-29,Dudley Group,Hi-vis vest,95,11.68,1109.60
+2025-03-30,Perez Inc,Office chair,191,318.14,60764.74
+2025-01-27,Davis and Sons,Water sampling kit,70,138.66,9706.20
+2025-07-02,"Walter, Edwards and Rios",Network switch,50,434.57,21728.50
+2025-06-05,Garcia-James,Network switch,48,350.25,16812.00
+2025-06-26,"Reid, Ferguson and Sanchez",Network switch,151,884.09,133497.59
+2025-03-01,"Henderson, Ramirez and Lewis",Laptop,26,1607.52,41795.52
+2025-09-28,"Flowers, Martin and Kelly",Monitor 27in,46,252.54,11616.84
+2024-10-28,"Flowers, Martin and Kelly",Safety gloves (pair),71,2.32,164.72
+2025-08-23,"Walter, Edwards and Rios",Laptop,179,1735.70,310690.30
+2025-07-21,Abbott-Munoz,Water sampling kit,27,237.73,6418.71
+2025-01-03,Doyle Ltd,Water sampling kit,123,162.08,19935.84
+2024-11-03,Arnold Ltd,Laptop,123,781.20,twelve
+2025-09-17,Doyle Ltd,Water sampling kit,19,185.98,3533.62
+2025-03-05,"Mcclain, Miller and Henderson",Safety gloves (pair),39,7.68,299.52
+2025-05-02,"Reid, Ferguson and Sanchez",Hard hat,31,28.95,897.45
+2025-06-25,Arnold Ltd,Hi-vis vest,159,8.71,1384.89
+2025-07-29,"Mcclure, Ward and Lee",Water sampling kit,114,137.04,15622.56
+2025-08-09,Morales-Jones,Laptop,146,1364.18,199170.28
+2025-01-17,Garcia-James,Toner cartridge,196,76.62,15017.52
+2024-12-28,"Flowers, Martin and Kelly",Cleaning supplies,21,21.89,459.69
+2025-05-19,Perez Inc,Toner cartridge,41,60.21,2468.61
+2025-01-27,Abbott-Munoz,Hi-vis vest,121,9.50,1149.50
+2025-05-21,"Mcclain, Miller and Henderson",Network switch,73,698.03,50956.19
+2025-08-17,"Adams, Zuniga and Wong",Cleaning supplies,60,70.21,4212.60
+2025-07-06,"Henderson, Ramirez and Lewis",Cleaning supplies,51,38.78,1977.78
+2024-12-12,"Mcclain, Miller and Henderson",Cleaning supplies,39,69.23,2699.97
+2025-08-01,Morales-Jones,Copy paper (box),43,41.47,1783.21
+2025-05-13,Davis and Sons,Printer,146,-656.66,-95872.36
+2025-04-25,Garcia-James,Water sampling kit,177,138.22,24464.94
+2024-11-11,"Reid, Ferguson and Sanchez",Lab reagent (1L),139,109.01,15152.39
+2025-08-06,Garcia-James,Copy paper (box),111,40.49,4494.39
+2025-09-11,"Adams, Zuniga and Wong",Copy paper (box),24,31.89,765.36
+2025-09-10,Garcia-James,Hi-vis vest,6,17.99,107.94
+2024-12-29,Galloway-Wyatt,Hi-vis vest,11,15.16,166.76
+2025-02-20,"Gardner, Robinson and Lawrence",Lab reagent (1L),167,100.76,16826.92
+2025-06-09,"Mcclain, Miller and Henderson",Hi-vis vest,112,13.62,1550.74
+2025-03-14,"Watts, Robinson and Nguyen",Water sampling kit,90,156.46,14081.40
+2025-09-21,Galloway-Wyatt,Toner cartridge,42,86.38,3627.96
+2025-07-09,Doyle Ltd,Laptop,170,1736.97,295284.90
+2025-03-15,Davis and Sons,Water sampling kit,23,140.04,3220.92
+2024-10-01,"Watts, Robinson and Nguyen",Field notebook,104,13.51,1405.04
+2024-10-28,Blake and Sons,Printer,139,404.09,56168.51
+2025-06-13,Gray-Mayo,Lab reagent (1L),93,129.62,12054.66
+2025-02-14,"Flowers, Martin and Kelly",Water sampling kit,195,94.03,18335.85
+2025-09-23,Galloway-Wyatt,Safety gloves (pair),74,5.07,375.18
+2025-08-08,"Henderson, Ramirez and Lewis",Toner cartridge,8,137.85,1102.80
+2024-10-08,"Flowers, Martin and Kelly",Network switch,41,431.31,17683.71
+2024-11-28,Williams and Sons,Office chair,24,200.89,4821.36
+2025-06-13,Perez Inc,Toner cartridge,166,126.57,21010.62
+2025-05-01,Galloway-Wyatt,Laptop,131,1461.22,191419.82
+2024-12-14,Arnold Ltd,Water sampling kit,63,164.94,10391.22
+2024-12-09,"Mcclain, Miller and Henderson",Hard hat,154,27.71,4267.34
+2025-05-01,Blair PLC,Laptop,198,1558.51,308584.98
+2024-10-02,Abbott-Munoz,Air filter,130,40.04,5205.20
+2025-07-24,"Watts, Robinson and Nguyen",Network switch,77,789.48,60789.96
+2025-06-05,Dudley Group,Water sampling kit,39,163.15,6362.85
+2025-04-12,Williams and Sons,Monitor 27in,142,363.09,51558.78
+2025-09-23,"Henderson, Ramirez and Lewis",Air filter,83,85.22,7073.26
+2025-04-29,Doyle Ltd,Hi-vis vest,99,8.80,871.20
+2025-04-14,Arnold Ltd,Monitor 27in,191,293.51,56060.41
+2025-06-11,Doyle Ltd,Cleaning supplies,167,73.79,12322.93
+2025-03-19,Davis and Sons,Safety gloves (pair),129,8.76,1130.04
+2025-05-22,"Rodriguez, Figueroa and Sanchez",Printer,113,204.84,23146.92
+2025-09-01,"Guzman, Hoffman and Baldwin",Network switch,37,498.79,18455.23
+2025-02-13,Blair PLC,Toner cartridge,121,122.52,14824.92
+2024-11-11,Blair PLC,Hi-vis vest,178,10.77,1917.06
+2025-04-13,Blair PLC,Printer,173,622.64,107716.72
+2025-06-07,"Flowers, Martin and Kelly",Cleaning supplies,184,67.91,12495.44
+2030-12-11,"Watts, Robinson and Nguyen",Copy paper (box),159,29.16,4636.44
+2024-11-16,"Mcclure, Ward and Lee",Air filter,74,94.81,7015.94
+2024-11-21,Williams and Sons,Toner cartridge,195,110.70,21586.50
+2024-10-15,Doyle Ltd,Safety gloves (pair),178,4.10,729.80
+2025-04-10,"Mcclure, Ward and Lee",Monitor 27in,15,250.41,3756.15
+2025-07-17,"Watts, Robinson and Nguyen",Safety gloves (pair),63,5.72,360.36
+2024-11-10,"Reid, Ferguson and Sanchez",Field notebook,47,5.87,275.89
+2025-02-01,Galloway-Wyatt,Printer,98,490.84,48102.32
+2025-05-25,Gray-Mayo,Air filter,150,30.73,4609.50
+2024-10-05,Williams and Sons,Laptop,118,943.63,111348.34
+2024-12-20,"Mcclain, Miller and Henderson",Air filter,74,70.82,5240.68
+2025-03-03,Gray-Mayo,Water sampling kit,89,257.84,22947.76
+2031-12-18,Blake and Sons,Office chair,177,210.04,37177.08
+2031-11-25,"Adams, Zuniga and Wong",Office chair,124,158.40,19641.60
+2025-09-24,Abbott-Munoz,Monitor 27in,148,251.01,37149.48
+2024-10-05,"Adams, Zuniga and Wong",Copy paper (box),169,34.73,5869.37
+2024-10-26,"Reid, Ferguson and Sanchez",Printer,176,578.07,101740.32
+2025-02-24,"Walter, Edwards and Rios",Network switch,128,786.33, 
+2025-03-30,"Henderson, Ramirez and Lewis",Field notebook,59,10.68,630.12
+2025-09-13,"Walter, Edwards and Rios",Cleaning supplies,49,51.12,2504.88
+2024-12-10,Gray-Mayo,Network switch,197,668.24,131658.00
+2025-03-08,Williams and Sons,Toner cartridge,161,111.71,17985.31
+2024-12-07,"Mcclain, Miller and Henderson",Copy paper (box),149,34.20,5095.80
+2025-05-01,"Gardner, Robinson and Lawrence",Air filter,76,44.50,3382.00
+2025-04-06,James Group,Hard hat,34,34.66,1178.44
+2025-02-09,Galloway-Wyatt,Lab reagent (1L),70,162.88,11401.60
+2025-03-23,Davis and Sons,Field notebook,76,12.21,927.96
+2025-01-24,"Watts, Robinson and Nguyen",Water sampling kit,20,109.63,2192.60
+2025-07-13,Dudley Group,Network switch,173,886.36,153340.28
+2025-07-02,Davis and Sons,Toner cartridge,102,61.11,6233.22
+2025-09-10,Garcia-James,Water sampling kit,95,202.74,19260.30
+2025-04-09,Davis and Sons,Hi-vis vest,98,15.87,1555.26
+2025-08-14,"Flowers, Martin and Kelly",Cleaning supplies,60,41.70,2502.00
+2024-11-02,Gray-Mayo,Monitor 27in,157,233.13,36601.41
+2025-03-04,Gray-Mayo,Printer,119,650.16,77369.04
+2024-10-20,Abbott-Munoz,Office chair,30,170.32,5109.60
+2025-07-03,"Guzman, Hoffman and Baldwin",Water sampling kit,30,102.01,3060.30
+2025-09-22,"Flowers, Martin and Kelly",Office chair,117,253.56,29666.52
+2024-12-19,"Mcclure, Ward and Lee",Office chair,151,387.22,58470.22
+2025-08-12,"Mcclure, Ward and Lee",Cleaning supplies,26,64.52,1677.52
+2025-01-20,Williams and Sons,Laptop,9,1443.82,12994.38
+2024-11-05,"Walter, Edwards and Rios",Office chair,85,220.30,18725.50
+2025-08-27,Dudley Group,Monitor 27in,140,396.41,55497.40
+2024-12-02,Williams and Sons,Copy paper (box),102,32.69,3334.38
+2025-08-24,"Reid, Ferguson and Sanchez",Toner cartridge,170,76.97,13084.90
+2025-02-02,"Guzman, Hoffman and Baldwin",Copy paper (box),13,41.38,537.94
+2025-07-11,Blake and Sons,Field notebook,145,6.26,907.70
+2025-01-28,Blair PLC,Hi-vis vest,56,15.76,882.56
+2025-08-02,"Rodriguez, Figueroa and Sanchez",Field notebook,38,12.68,481.84
+2025/13/01,Garcia-James,Laptop,38,1785.66,67855.08
+2024-10-14,"Guzman, Hoffman and Baldwin",Field notebook,45,5.21,234.45
+2025-01-30,"Adams, Zuniga and Wong",Copy paper (box),92,41.43,3811.56
+2024-10-27,"Guzman, Hoffman and Baldwin",Monitor 27in,5,221.82,1109.10
+2024-11-02,Galloway-Wyatt,Network switch,108,577.74,62395.92
+2025-07-31,Davis and Sons,Water sampling kit,200,148.36,29672.00
+2025-08-11,Doyle Ltd,Water sampling kit,129,123.77,15966.33
+2025-05-23,Gray-Mayo,Network switch,169,574.59,97105.71
+2025-04-24,"Mcclure, Ward and Lee",Copy paper (box),16,44.98,719.68
+2025-05-16,"Mcclain, Miller and Henderson",Cleaning supplies,28,42.89,1200.92
+2024-12-15,"Mcclain, Miller and Henderson",Air filter,21,44.16,927.36
+2025-07-27,"Flowers, Martin and Kelly",Safety gloves (pair),71,6.37,452.27
+2025-08-02,James Group,Network switch,84,479.01,40236.84
+2025-05-09,Davis and Sons,Laptop,117,1231.38,144071.46
+2025-09-01,Gray-Mayo,Field notebook,180,5.26,946.80
+2025-01-19,"Mcclure, Ward and Lee",Air filter,197,61.35,12085.95
+2025-05-21,Arnold Ltd,Water sampling kit,59,157.42,9287.78
+2025-05-07,Blair PLC,Office chair,187,154.23,28841.01
+2024-12-18,"Watts, Robinson and Nguyen",Cleaning supplies,66,35.58,2348.28
+2024-11-13,"Mcclain, Miller and Henderson",Air filter,122,25.03,3053.66
+2025-04-09,"Guzman, Hoffman and Baldwin",Office chair,25,388.05,9701.25
+2025-07-15,"Flowers, Martin and Kelly",Lab reagent (1L),16,123.83,1981.28
+2025-03-31,"Watts, Robinson and Nguyen",Monitor 27in,172,209.34,36006.48
+2024-10-27,Abbott-Munoz,Field notebook,109,13.55,1476.95
+2025-07-23,James Group,Hi-vis vest,80,10.22,817.60
+2025-01-23,Davis and Sons,Hard hat,40,31.42,1256.80
+2025-02-20,"Adams, Zuniga and Wong",Monitor 27in,143,268.21,38354.03
+2030-01-24,"Reid, Ferguson and Sanchez",Hard hat,110,36.13,3974.30
+2025-08-08,"Watts, Robinson and Nguyen",Cleaning supplies,165,47.07,7766.55
+2025-01-01,Garcia-James,Printer,178,297.10,52883.80
+2025-03-23,Dudley Group,Network switch,196,430.11,84301.56
+2025-07-17,"Watts, Robinson and Nguyen",Copy paper (box),47,42.79,2011.13
+2025-08-21,"Rodriguez, Figueroa and Sanchez",Office chair,18,171.07,3079.26
+2025-04-11,"Mcclure, Ward and Lee",Toner cartridge,192,102.44,19668.48
+2025-03-09,Morales-Jones,Water sampling kit,88,112.55,9904.40
+2025-08-02,"Mcclain, Miller and Henderson",Monitor 27in,199,405.94,80782.06
+2025-08-13,Doyle Ltd,Air filter,14,31.67,443.38
+2025-09-04,"Mcclure, Ward and Lee",Cleaning supplies,21,29.14,611.94
+2025-02-17,Blake and Sons,Water sampling kit,156,162.36,25328.16
+2025-05-09,Davis and Sons,Field notebook,132,5.25,693.00
+2025-06-07,James Group,Laptop,174,1430.26,248865.24
+2025-04-21,"Reid, Ferguson and Sanchez",Cleaning supplies,79,14.86,1173.94
+2025-01-17,"Walter, Edwards and Rios",Copy paper (box),2,31.48,62.96
+2025-03-17,Davis and Sons,Safety gloves (pair),196,3.79,742.84
+2024-12-29,"Guzman, Hoffman and Baldwin",Copy paper (box),128,40.70,5209.60
+2025-06-14,"Flowers, Martin and Kelly",Office chair,137,373.32,51144.84
+2024-11-06,Arnold Ltd,Printer,172,593.41,102066.52
+2024-10-10,Williams and Sons,Printer,190,173.27,32921.30
+2025-07-22,"Mcclure, Ward and Lee",Air filter,20,84.66,1693.20
+2025-05-02,Abbott-Munoz,Hi-vis vest,104,14.51,1509.04
+2025-03-16,"Gardner, Robinson and Lawrence",Toner cartridge,104,61.67,6413.68
+2025-09-19,Dudley Group,Field notebook,159,9.06,1440.54
+2025-02-02,"Mcclure, Ward and Lee",Toner cartridge,112,127.56,14286.72
+2025-04-21,Abbott-Munoz,Hi-vis vest,103,12.29,1265.87
+2024-12-26,"Mcclain, Miller and Henderson",Network switch,87,370.67,32248.29
+2025-06-19,Blake and Sons,Lab reagent (1L),163,48.24,7863.12
+2025-08-27,"Guzman, Hoffman and Baldwin",Air filter,199,46.20,9193.80
+2025-01-10,"Gardner, Robinson and Lawrence",Hard hat,27,18.66,503.82
+2025-09-01,"Mcclain, Miller and Henderson",Hi-vis vest,40,15.12,604.80
+2025-05-26,"Walter, Edwards and Rios",Safety gloves (pair),198,6.40,1267.20
+2025-09-14,"Adams, Zuniga and Wong",Hi-vis vest,195,12.95,2525.25
+2025-03-15,Gray-Mayo,Cleaning supplies,163,74.15,12086.45
+2025-05-29,Williams and Sons,Monitor 27in,39,285.54,11136.06
+2031-10-03,Doyle Ltd,Cleaning supplies,78,62.17,4849.26
+2025-05-25,Williams and Sons,Monitor 27in,130,197.81,25715.30
+2025-02-24,"Mcclain, Miller and Henderson",Copy paper (box),15,34.27,514.05
+2025-06-17,Arnold Ltd,Cleaning supplies,24,50.75,1218.00
+2024-10-22,Williams and Sons,Water sampling kit,149,182.01,27119.49
+2025-03-14,"Reid, Ferguson and Sanchez",Air filter,147,68.89,10126.83
+2024-11-01,Williams and Sons,Water sampling kit,129,111.40,14370.60
+2024-11-13,James Group,Toner cartridge,88,138.59,12195.92
+2025-09-28,Williams and Sons,Cleaning supplies,45,14.47,651.15
+2024-12-21,Dudley Group,Water sampling kit,135,176.48,23824.80
+2025-03-23,"Watts, Robinson and Nguyen",Monitor 27in,73,272.98,19927.54
+2025-08-28,Blair PLC,Hi-vis vest,14,15.47,216.58
+2025-09-13,Arnold Ltd,Toner cartridge,85,67.56,5742.60
+2025-09-02,"Reid, Ferguson and Sanchez",Laptop,65,1482.29,96361.05
+2025-07-26,"Watts, Robinson and Nguyen",Printer,39,333.35,13000.65
+2025-09-01,Perez Inc,Safety gloves (pair),90,0.00,0.00
+2025-09-28,"Mcclain, Miller and Henderson",Cleaning supplies,101,20.12,2032.12
+2025-03-18,"Guzman, Hoffman and Baldwin",Laptop,144,1083.18,155977.92
+2025-09-16,James Group,Cleaning supplies,180,64.22,11559.60
+2025-06-18,Dudley Group,Toner cartridge,166,113.64,18864.24
+2025-01-18,Blair PLC,Copy paper (box),93,33.25,3092.25
+2024-12-10,"Guzman, Hoffman and Baldwin",Field notebook,125,6.11,763.75
+2024-11-21,James Group,Toner cartridge,76,127.55,9693.80
+2025-06-27,Doyle Ltd,Field notebook,139,13.19,1833.41
+2025-08-13,"Guzman, Hoffman and Baldwin",Cleaning supplies,87,67.21,5847.27
+2025-01-01,Perez Inc,Hi-vis vest,97,7.85,761.45
+2024-12-24,Morales-Jones,Field notebook,160,12.90,2064.00
+2025-09-12,Morales-Jones,Water sampling kit,12,156.90,1882.80
+2031-05-24,"Henderson, Ramirez and Lewis",Hard hat,114,30.26,3449.64
+2025-05-29,Blake and Sons,Lab reagent (1L),62,79.51,4929.62
+2025-05-14,Williams and Sons,Monitor 27in,174,407.31,70871.94
+2025-06-15,James Group,Field notebook,73,12.56,916.88
+2025-08-06,"Guzman, Hoffman and Baldwin",Office chair,42,414.08,17391.36
+2025-06-04,Dudley Group,Printer,65,178.70,11615.50
+2025-06-22,Davis and Sons,Lab reagent (1L),27,143.82,12 pcs
+2025-02-17,Williams and Sons,Laptop,22,1527.58,33606.76
+2025-05-12,"Mcclain, Miller and Henderson",Air filter,132,31.05,4098.60
+2025-03-28,"Rodriguez, Figueroa and Sanchez",Air filter,57,81.25,4631.25
+2025-04-10,"Henderson, Ramirez and Lewis",Office chair,14,262.72,3678.08
+2024-10-15,Blair PLC,Office chair,21,254.97,5354.37
+2025-08-29,Blair PLC,Air filter,26,82.94,2156.44
+2025-02-24,Galloway-Wyatt,Field notebook,38,5.51,209.38
+2025-05-29,Williams and Sons,Network switch,36,736.01,26496.36
+2024-10-10,Garcia-James,Hi-vis vest,2,16.87,33.74
+2025-08-08,James Group,Hard hat,39,28.72,1120.08
+2025-01-30,Abbott-Munoz,Office chair,29,399.42,11583.18
+2025-08-24,"Reid, Ferguson and Sanchez",Toner cartridge,13,79.08,1028.04
+2025-06-13,"Reid, Ferguson and Sanchez",Water sampling kit,17,104.40,1774.80
+2025-07-22,"Henderson, Ramirez and Lewis",Lab reagent (1L),5,131.11,655.55
+2024-10-01,"Reid, Ferguson and Sanchez",Network switch,37,418.06,15468.22
+2025-01-04,"Watts, Robinson and Nguyen",Monitor 27in,62,316.96,19651.52
+2025-04-03,"Mcclain, Miller and Henderson",Cleaning supplies,22,44.98,989.56
+2025-06-17,"Flowers, Martin and Kelly",Lab reagent (1L),140,111.17,15563.80
+2024-10-23,Gray-Mayo,Copy paper (box),100,42.85,4285.00
+2024-10-09,Dudley Group,Office chair,96,211.31,20285.76
+2025-09-02,Gray-Mayo,Field notebook,18,7.79,140.22
+2025-03-20,"Guzman, Hoffman and Baldwin",Toner cartridge,198,106.55,21096.90
+2025-08-26,"Gardner, Robinson and Lawrence",Copy paper (box),91,37.28,3392.48
+2025-09-22,Galloway-Wyatt,Printer,200,526.58,105316.00
+2024-11-02,Perez Inc,Cleaning supplies,47,63.12,2966.64
+2025-01-12,Doyle Ltd,Field notebook,118,4.41,520.38
+2025-03-11,Abbott-Munoz,Field notebook,52,13.74,714.48
+2025-07-06,Galloway-Wyatt,Lab reagent (1L),102,188.26,19202.52
+2025-01-06,Abbott-Munoz,Laptop,10,1516.28,15162.80
+2025-09-01,Blair PLC,Monitor 27in,200,191.47,38294.00
+2025-05-12,Arnold Ltd,Laptop,32,1569.24,50215.68
+2025-04-16,Blair PLC,Network switch,113,828.35,93603.55
+2025-04-07,James Group,Safety gloves (pair),128,6.84,875.52
+2024-11-10,"Mcclure, Ward and Lee",Laptop,22,1486.14,32695.08
+2025-03-14,Davis and Sons,Hi-vis vest,47,12.55,589.85
+2025-03-06,Williams and Sons,Toner cartridge,84,112.87,9481.08
+2025-09-19,Williams and Sons,Hi-vis vest,184,11.11,2044.24
+2025-03-30,"Reid, Ferguson and Sanchez",Monitor 27in,115,190.17,21869.55
+2030-05-04,"Mcclain, Miller and Henderson",Office chair,71,350.21,24864.91
+2025-06-20,Morales-Jones,Cleaning supplies,164,37.59,6164.76
+2024-12-13,"Reid, Ferguson and Sanchez",Cleaning supplies,41,72.03,2953.23
+2024-11-04,"Henderson, Ramirez and Lewis",Cleaning supplies,113,14.19,1603.47
+2025-04-15,"Adams, Zuniga and Wong",Field notebook,166,8.03,1332.98
+2025-05-19,Dudley Group,Copy paper (box),155,30.61,4744.55
+2025-07-21,"Guzman, Hoffman and Baldwin",Monitor 27in,114,363.14,41397.96
+2025-08-29,Garcia-James,Lab reagent (1L),94,93.69,8806.86
+2025-01-04,Galloway-Wyatt,Hard hat,30,15.65,469.50
+2024-11-30,Garcia-James,Lab reagent (1L),100,176.17,17617.00
+2025-01-18,"Reid, Ferguson and Sanchez",Field notebook,67,11.74,786.58
+2025-06-09,Blake and Sons,Laptop,178,1703.95,303303.10
+2025-05-20,"Gardner, Robinson and Lawrence",Toner cartridge,35,128.23,4488.05
+2024-11-14,"Watts, Robinson and Nguyen",Air filter,183,53.38,9768.54
+2025-09-29,"Mcclain, Miller and Henderson",Printer,82,517.31,42419.42
+2025-03-03,"Gardner, Robinson and Lawrence",Lab reagent (1L),139,76.46,10627.94
+2025-08-23,"Gardner, Robinson and Lawrence",Network switch,182,850.58,154805.56
+2024-12-02,Blake and Sons,Field notebook,93,9.60,892.80
+2025-06-10,"Rodriguez, Figueroa and Sanchez",Field notebook,36,6.60,237.60
+2025-05-28,"Flowers, Martin and Kelly",Monitor 27in,142,317.35,45063.70
+2024-11-03,Abbott-Munoz,Safety gloves (pair),157,8.19,1285.83
+2025-06-27,"Mcclure, Ward and Lee",Office chair,184,378.79,69697.36
+2024-11-07,"Guzman, Hoffman and Baldwin",Field notebook,105,13.06,1371.30
+2025-05-27,"Watts, Robinson and Nguyen",Monitor 27in,165,197.80,32637.00
+2025-07-10,Gray-Mayo,Lab reagent (1L),89,50.53,4497.17
+2024-12-06,"Mcclure, Ward and Lee",Hi-vis vest,47,15.21,714.87
+2025-06-23,"Guzman, Hoffman and Baldwin",Lab reagent (1L),15,163.02,2445.30
+2025-09-29,"Henderson, Ramirez and Lewis",,43,836.26,35959.18
+2024-11-10,Garcia-James,Monitor 27in,133,394.78,52505.74
+2025-02-18,"Guzman, Hoffman and Baldwin",Hard hat,163,38.91,6342.33
+2024-11-17,James Group,Cleaning supplies,78,50.71,3955.38
+2025-07-25,"Guzman, Hoffman and Baldwin",Cleaning supplies,44,49.28,2168.32
+2025-08-06,Blair PLC,Safety gloves (pair),169,6.37,1076.53
+2024-10-15,"Mcclain, Miller and Henderson",Printer,145,172.66,25035.70
+2025-02-13,Gray-Mayo,Copy paper (box),165,41.11,6783.15
+2025-08-13,Gray-Mayo,Hard hat,197,29.30,5772.10
+07/07/2025,Abbott-Munoz,Copy paper (box),128,43.11,5518.08
+2025-09-16,Arnold Ltd,Cleaning supplies,78,42.43,3309.54
+2024-10-31,"Gardner, Robinson and Lawrence",Laptop,117,733.92,85868.64
+2025-01-13,Blair PLC,Water sampling kit,107,169.74,18162.18
+13/03/2025,Morales-Jones,Hi-vis vest,37,9.75,360.75
+2024-12-06,"Walter, Edwards and Rios",Printer,89,686.46,61094.94
+2025-03-13,"Henderson, Ramirez and Lewis",Monitor 27in,132,314.80,41553.60
+2025-02-04,"Guzman, Hoffman and Baldwin",Water sampling kit,32,131.81,4217.92
+2025-04-15,"Reid, Ferguson and Sanchez",Toner cartridge,13,83.22,1081.86
+2024-12-21,Blair PLC,Office chair,64,466.57,29860.48
+2025-01-06,"Walter, Edwards and Rios",Air filter,148,74.08,10963.84
+2025-05-28,Galloway-Wyatt,Safety gloves (pair),128,8.97,1148.16
+2024-11-16,Arnold Ltd,Air filter,79,57.30,4526.70
+2025-01-19,"Adams, Zuniga and Wong",Lab reagent (1L),118,184.67,21791.06
+2025-06-11,"Reid, Ferguson and Sanchez",Monitor 27in,13,192.13,2497.69
+2025-02-24,"Flowers, Martin and Kelly",Air filter,168,70.44,11833.92
+2025-02-13,Morales-Jones,Copy paper (box),28,35.33,989.24
+2024-10-24,Arnold Ltd,Monitor 27in,196,276.78,54248.88
+2025-04-04,"Flowers, Martin and Kelly",Copy paper (box),146,37.55,5482.30
+2025-05-19,"Walter, Edwards and Rios",Laptop,19,1094.30,20791.70
+2025-08-16,"Watts, Robinson and Nguyen",Lab reagent (1L),72,162.05,11667.60
+2024-11-19,Arnold Ltd,Hi-vis vest,31,7.54,233.74
+2025-04-06,"Walter, Edwards and Rios",Monitor 27in,87,313.88,27307.56
+2025-04-24,James Group,Safety gloves (pair),51,6.22,317.22
+2025-03-20,Galloway-Wyatt,Copy paper (box),12,28.66,343.92
+2025-06-21,"Guzman, Hoffman and Baldwin",Lab reagent (1L),117,53.83,6298.11
+2025-04-20,"Reid, Ferguson and Sanchez",Monitor 27in,157,256.45,40262.65
+2025-06-17,James Group,Network switch,77,623.73,48027.21
+2025-03-03,Galloway-Wyatt,Lab reagent (1L),126,143.40,18068.40
+2025-09-10,Davis and Sons,Printer,5,352.60,1763.00
+2025-09-18,Gray-Mayo,Office chair,150,230.76,34614.00
+2025-09-01,"Walter, Edwards and Rios",Copy paper (box),153,36.07,5518.71
+2024-10-27,"Adams, Zuniga and Wong",Hi-vis vest,148,8.73,1292.04
+2025-08-14,"Walter, Edwards and Rios",Water sampling kit,44,176.74,7776.56
+2025-09-14,"Henderson, Ramirez and Lewis",Printer,98,231.28,22665.44
+2024-11-26,Blake and Sons,Copy paper (box),147,44.12,6485.64
+2024-12-17,"Mcclure, Ward and Lee",Copy paper (box),113,33.33,3766.29
+2025-08-10,Galloway-Wyatt,Network switch,53,499.06,26450.18
+2025-09-27,"Guzman, Hoffman and Baldwin",Printer,189,550.07,103963.23
+2025-09-05,Galloway-Wyatt,Lab reagent (1L),54,119.74,6465.96
+2024-12-28,Williams and Sons,Lab reagent (1L),97,80.20,7779.40
+2025-03-31,"Watts, Robinson and Nguyen",Air filter,137,45.67,6256.79
+2025-09-20,Garcia-James,Field notebook,185,11.49,2125.65
+2025-02-04,Garcia-James,Hi-vis vest,124,8.31,1030.44
+2025-03-02,"Walter, Edwards and Rios",Lab reagent (1L),77,65.98,5080.46
+2025-03-09,Morales-Jones,Water sampling kit,88,112.55,9904.40
+2025-02-18,Abbott-Munoz,Monitor 27in,123,263.71,32436.33
+2025-04-13,Arnold Ltd,Toner cartridge,147,114.13,16777.11
+2024-12-14,Abbott-Munoz,Printer,89,675.03,60077.67
+2024-11-10,Dudley Group,Copy paper (box),74,44.24,3273.76
+2025-06-03,Blake and Sons,Air filter,114,69.20,7888.80
+2025-07-15,Perez Inc,Hard hat,138,21.78,3005.64
+2025-07-28,"Henderson, Ramirez and Lewis",Laptop,36,775.61,27921.96
+2025-06-29,"Henderson, Ramirez and Lewis",Hard hat,13,31.75,412.75
+2025-04-30,Blair PLC,Cleaning supplies,60,15.31,918.60
+2024-12-10,"Rodriguez, Figueroa and Sanchez",Network switch,121,288.37,34892.77
+2025-06-01,Galloway-Wyatt,Lab reagent (1L),41,95.11,3899.51
+2025-02-25,Blair PLC,Cleaning supplies,52,59.62,3100.24
+2024-11-15,Gray-Mayo,Laptop,166,718.04,119194.64
+2024-10-20,"Gardner, Robinson and Lawrence",Hi-vis vest,60,12.42,745.20
+2024-10-19,Arnold Ltd,Office chair,46,456.21,20985.66
+2025-02-26,Doyle Ltd,Field notebook,127,6.05,768.35
+2024-11-24,Blair PLC,Copy paper (box),77,37.66,2899.82
+2025-07-06,James Group,Laptop,117,1787.46,209132.82
+2025-05-28,Garcia-James,Water sampling kit,35,233.94,8187.90
+2025-05-23,Gray-Mayo,Hard hat,29,23.27,674.83
+2025-03-22,Abbott-Munoz,Laptop,184,864.13,158999.92
+2024-12-29,"Reid, Ferguson and Sanchez",Hi-vis vest,173,0.00,0.00
+2025-05-07,James Group,Printer,164,643.37,abc
+2024-11-18,"Gardner, Robinson and Lawrence",Monitor 27in,23,276.20,6352.60
+2025-02-05,"Rodriguez, Figueroa and Sanchez",Safety gloves (pair),123,4.27,525.21
+2025-02-14,Blair PLC,Laptop,99,920.85,91164.15
+2024-10-06,Garcia-James,Laptop,150,1481.31,222196.50
+2024-11-01,"Watts, Robinson and Nguyen",Cleaning supplies,93,55.64,5174.52
+2025-04-26,"Watts, Robinson and Nguyen",Toner cartridge,120,84.54,10144.80
+2024-10-15,"Mcclain, Miller and Henderson",Printer,145,172.66,25035.70
+2025-01-22,"Henderson, Ramirez and Lewis",Cleaning supplies,76,35.16,2672.16
+2025-08-07,Dudley Group,Safety gloves (pair),123,3.07,377.61
+2025-05-30,"Walter, Edwards and Rios",Office chair,180,317.72,57189.60
+2025-02-04,"Watts, Robinson and Nguyen",Lab reagent (1L),171,162.10,27719.10
+2024-11-11,James Group,Field notebook,153,13.60,2080.80
+2024-11-09,"Adams, Zuniga and Wong",Water sampling kit,136,208.16,28309.76
+2025-06-16,Blake and Sons,Toner cartridge,16,126.30,2020.80
+2031-02-18,James Group,Hi-vis vest,138,7.80,1076.40
+2025-07-26,Galloway-Wyatt,Water sampling kit,30,204.05,6121.50
+2024-10-29,Williams and Sons,Toner cartridge,131,95.64,12528.84
+2025-07-16,Doyle Ltd,Safety gloves (pair),132,4.91,648.12
+2025-03-07,Morales-Jones,Lab reagent (1L),119,137.64,16379.16
+2024-10-02,Morales-Jones,Copy paper (box),102,32.33,3297.66
+2025-05-05,Dudley Group,Hard hat,149,16.83,2507.67
+2024-10-31,"Mcclain, Miller and Henderson",Network switch,17,587.99,9995.83
+2025-04-28,"Gardner, Robinson and Lawrence",Air filter,121,22.38,2707.98
+2025-08-27,"Mcclure, Ward and Lee",Field notebook,35,12.42,434.70
+2025-02-30,Arnold Ltd,Monitor 27in,98,287.65,28189.70
+2025-07-04,"Guzman, Hoffman and Baldwin",Toner cartridge,175,137.13,23997.75
+2025-07-03,Arnold Ltd,Cleaning supplies,90,19.47,1752.30
+2025-01-23,"Rodriguez, Figueroa and Sanchez",Lab reagent (1L),33,N/A,4833.18
+2025-05-26,"Watts, Robinson and Nguyen",Field notebook,6,14.76,88.56
+2025-04-13,"Henderson, Ramirez and Lewis",Network switch,140,508.41,71177.40
+2025-02-19,Blake and Sons,Hard hat,118,23.65,2790.70
+2024-10-17,"Watts, Robinson and Nguyen",Air filter,186,77.41,14398.26
+2024-10-09,"Henderson, Ramirez and Lewis",Office chair,158,395.78,62533.24
+2024-10-18,Williams and Sons,Hard hat,18,17.52,315.36
+2024-10-25,"Henderson, Ramirez and Lewis",Hi-vis vest,173,14.44,2498.12
+2025-01-28,"Flowers, Martin and Kelly",Network switch,12,493.54,5922.48
+2024-10-29,"Guzman, Hoffman and Baldwin",Hard hat,194,36.59,7098.46
+2025-07-22,Blair PLC,Lab reagent (1L),75,67.47,5060.25
+2025-03-14,"Henderson, Ramirez and Lewis",Hi-vis vest,154,15.27,2351.58
+2025-06-24,"Henderson, Ramirez and Lewis",Laptop,37,1783.55,65991.35
+2025-07-13,"Adams, Zuniga and Wong",Office chair,77,219.06,16867.62
+2025-08-17,"Watts, Robinson and Nguyen",Air filter,189,88.37,16701.93
+2025-03-26,Gray-Mayo,Office chair,143,298.42,42674.06
+2025-03-13,Perez Inc,Cleaning supplies,98,61.51,6027.98
+2025-04-11,"Gardner, Robinson and Lawrence",Office chair,105,173.72,18240.60
+2025-01-24,Abbott-Munoz,Field notebook,138,9.21,1270.98
+2025-05-26,Doyle Ltd,Printer,182,229.39,41748.98
+2025-07-13,James Group,Lab reagent (1L),106,184.85,19594.10
+2025-01-13,Blair PLC,Safety gloves (pair),100,3.70,370.00
+2025-04-08,"Mcclain, Miller and Henderson",Cleaning supplies,21,70.10,1472.10
+2024-10-27,Garcia-James,Lab reagent (1L),186,162.71,30264.06
+2024-10-21,"Mcclain, Miller and Henderson",Office chair,173,337.79,58437.67
+2025-09-09,"Flowers, Martin and Kelly",Hard hat,195,29.69,5789.55
+2025-03-20,Abbott-Munoz,Hard hat,123,20.22,2487.06
+2025-01-06,Morales-Jones,Air filter,4,35.89,143.56
+2025-06-03,"Henderson, Ramirez and Lewis",Toner cartridge,192,139.97,26874.24
+2025-04-22,"Henderson, Ramirez and Lewis",Network switch,155,698.56,108276.80
+2025-04-13,Williams and Sons,Lab reagent (1L),83,154.08,12788.64
+2025-02-11,Dudley Group,Lab reagent (1L),167,87.48,14609.16
+2025-05-29,"Walter, Edwards and Rios",Lab reagent (1L),128,104.56,13383.68
+2025-04-08,Blair PLC,Printer,82,652.88,53536.16
+2025-01-22,Morales-Jones,Office chair,12,322.51,3870.12
+2025-07-27,"Adams, Zuniga and Wong",Safety gloves (pair),5,3.83,19.15
+2025-01-09,Blair PLC,Network switch,107,420.73,45018.11
+2025-02-03,Galloway-Wyatt,Hard hat,98,29.24,2865.52
+2025-03-22,Garcia-James,Lab reagent (1L),168,180.95,30399.60
+2025-08-25,Morales-Jones,Field notebook,126,14.63,1843.38
+2025-03-30,"Gardner, Robinson and Lawrence",Water sampling kit,118,114.44,13503.92
+2025-01-03,"Flowers, Martin and Kelly",Safety gloves (pair),185,5.83,1078.55
+2024-11-08,"Watts, Robinson and Nguyen",Cleaning supplies,16,45.01,720.16
+2024-12-10,Gray-Mayo,Copy paper (box),196,28.11,5509.56
+2024-10-05,Blake and Sons,Hard hat,18,32.68,588.24
+2025-08-13,Gray-Mayo,Lab reagent (1L),117,89.71,10496.07
+2025-09-03,Galloway-Wyatt,Cleaning supplies,158,69.50,10981.00
+2025-04-29,"Rodriguez, Figueroa and Sanchez",Copy paper (box),2,37.05,74.10
+2025-07-02,Abbott-Munoz,Copy paper (box),136,40.28,5478.08
+2025-09-11,"Mcclure, Ward and Lee",Copy paper (box),129,41.82,5394.78
+2024-11-19,James Group,Field notebook,46,5.18,238.28
+2025-06-27,Garcia-James,Safety gloves (pair),62,3.34,207.08
+2025-04-22,"Mcclain, Miller and Henderson",Printer,91,297.03,27029.73
+2025-02-02,Perez Inc,Monitor 27in,104,290.16,30176.64
+2024-11-11,Gray-Mayo,Hard hat,77,32.10,2471.70
+2024-11-17,Arnold Ltd,Printer,167,567.77,94817.59
+2024-10-29,Gray-Mayo,Office chair,97,318.97,30940.09
+2025-06-13,"Mcclure, Ward and Lee",Copy paper (box),180,30.91,5563.80
+2024-11-18,James Group,Cleaning supplies,85,47.65,4050.25
+2025-09-20,"Adams, Zuniga and Wong",Air filter,11,37.23,409.53
+2024-11-08,"Watts, Robinson and Nguyen",Water sampling kit,70,93.15,6520.50
+2025-07-16,"Watts, Robinson and Nguyen",Air filter,72,87.45,6296.40
+2025-03-11,"Rodriguez, Figueroa and Sanchez",Copy paper (box),46,43.79,2014.34
+2025-09-30,Arnold Ltd,Hard hat,151,18.60,2808.60
+2025-07-16,"Henderson, Ramirez and Lewis",Air filter,20,42.45,849.00
+2025-07-04,Blair PLC,Hi-vis vest,100,14.12,1412.00
+2025-09-18,Morales-Jones,Office chair,194,386.31,74944.14
+2025-03-27,Doyle Ltd,Toner cartridge,129,119.64,15433.56
+2024-11-08,Blair PLC,Toner cartridge,112,78.57,8799.84
+2025-08-01,Arnold Ltd,Hi-vis vest,197,13.37,2633.89
+2025-02-17,Williams and Sons,Field notebook,84,4.33,363.72
+2025-04-11,"Mcclure, Ward and Lee",Water sampling kit,59,147.27,8688.93
+2025-04-13,"Mcclain, Miller and Henderson",Safety gloves (pair),175,6.10,1067.50
+2025-02-04,Perez Inc,Field notebook,159,7.25,1152.75
+2025-04-13,Perez Inc,Toner cartridge,22,81.44,1822.42
+2025-04-18,Blair PLC,Field notebook,163,5.70,929.10
+2025-03-07,Williams and Sons,Monitor 27in,28,201.96,5654.88
+2024-12-07,"Mcclain, Miller and Henderson",Monitor 27in,195,244.74,47724.30
+2025-07-12,James Group,Safety gloves (pair),111,5.14,570.54
+2025-03-31,"Flowers, Martin and Kelly",Office chair,27,129.45,3495.15
+2025-03-16,Arnold Ltd,Toner cartridge,153,107.84,16499.52
+2024-11-13,Morales-Jones,Copy paper (box),75,35.03,2627.25
+2025-02-02,"Adams, Zuniga and Wong",Air filter,144,87.89,
+2024-12-26,"Guzman, Hoffman and Baldwin",Lab reagent (1L),44,139.65,6144.60
+2024-12-14,"Mcclain, Miller and Henderson",Laptop,78,958.67,74776.26
+2025-03-03,Galloway-Wyatt,Safety gloves (pair),112,3.93,440.16
+2025-02-04,Morales-Jones,Field notebook,20,7.97,159.40
+2025-01-09,Williams and Sons,Cleaning supplies,127,49.41,6275.07
+2025-04-21,Blair PLC,Toner cartridge,35,84.37,2952.95
+2025-03-18,Williams and Sons,Printer,159,358.94,57071.46
+2025-08-30,"Reid, Ferguson and Sanchez",Monitor 27in,111,375.71,41703.81
+2025-09-21,Blake and Sons,Safety gloves (pair),77,4.24,326.48
+2025-04-22,Blair PLC,Water sampling kit,81,116.09,9403.29
+2025-06-09,"Adams, Zuniga and Wong",Laptop,189,1449.20,273898.80
+2025-02-21,Arnold Ltd.,Field notebook,63,7.58,477.54
+2025-01-11,"Adams, Zuniga and Wong",Monitor 27in,30,403.70,12111.00
+2025-07-09,"Rodriguez, Figueroa and Sanchez",Lab reagent (1L),47,139.07,6536.29
+2025-01-16,Williams and Sons,Network switch,119,861.22,102485.18
+2024-11-05,"Mcclure, Ward and Lee",Field notebook,75,13.14,985.50
+2025-03-05,"Henderson, Ramirez and Lewis",Cleaning supplies,128,20.77,2658.56
+2025-05-05,Arnold Ltd,Laptop,169,827.26,139806.94
+2025-06-03,"Adams, Zuniga and Wong",Toner cartridge,115,139.26,16014.90
+2025-09-20,"Mcclure, Ward and Lee",Office chair,137,302.38,41426.06
+2025-04-03,Perez Inc,Lab reagent (1L),10,156.52,1565.20
+2024-11-13,Davis and Sons,Air filter,138,64.54,8906.52
+2025-03-31,"Gardner, Robinson and Lawrence",Field notebook,64,11.23,718.72
+2025-08-27,"Watts, Robinson and Nguyen",Cleaning supplies,157,14.79,2322.03
+2025-03-19,"Mcclure, Ward and Lee",Cleaning supplies,103,72.91,7509.73
+2025-01-22,James Group,Toner cartridge,3,67.89,203.67
+2025-09-18,"Adams, Zuniga and Wong",Network switch,133,599.44,79725.52
+2025-05-26,"Walter, Edwards and Rios",Hard hat,115,24.35,2800.25
+2024-12-17,Dudley Group,Cleaning supplies,151,55.50,8380.50
+2025-05-01,"Mcclain, Miller and Henderson",Copy paper (box),124,29.78,3692.72
+2025-03-09,Blair PLC,Toner cartridge,187,71.33,13338.71
+2025-03-28,Galloway-Wyatt,Water sampling kit,53,176.20,9338.60
+2025-05-20,Blair PLC,Toner cartridge,113,117.76,13306.88
+2025-09-29,Davis and Sons,Toner cartridge,77,63.57,4894.89
+2025-09-12,"Gardner, Robinson and Lawrence",Copy paper (box),88,39.02,3433.76
+2024-12-29,"Flowers, Martin and Kelly",Air filter,190,38.29,7275.10
+2025-05-25,"Henderson, Ramirez and Lewis",Safety gloves (pair),85,5.92,503.20
+2025-01-04,Gray-Mayo,Field notebook,104,10.93,1136.72
+2025-08-11,Blake and Sons,Cleaning supplies,111,36.92,4098.12
+2024-10-03,Perez Inc,Water sampling kit,152,160.17,24345.84
+2025-09-26,"Mcclain, Miller and Henderson",Hard hat,53,21.96,1163.88
+2025-07-02,"Gardner, Robinson and Lawrence",Hi-vis vest,27,15.59,420.93
+2024-11-28,Garcia-James, ,84,227.30,19093.20
+2025-08-24,Blair PLC,Cleaning supplies,126,45.25,5701.50
+2025-07-28,Davis and Sons,Hi-vis vest,100,13.34,1334.00
+2025-08-13,"Gardner, Robinson and Lawrence",Monitor 27in,91,-382.92,-34845.72
+2025-03-02,"Reid, Ferguson and Sanchez",Printer,173,538.29,93124.17
+2025-03-10,Davis and Sons,Hi-vis vest,22,14.07,309.54
+2025-04-10,Perez Inc,Hard hat,79,17.92,1415.68
+2025-08-02,"Guzman, Hoffman and Baldwin",Safety gloves (pair),131,4.72,618.32
+2025-06-07,Gray-Mayo,Hi-vis vest,99,11.08,1096.92
+2024-12-28,"Flowers, Martin and Kelly",Lab reagent (1L),178,177.07,31518.46
+2025-01-27,Abbott-Munoz,Hi-vis vest,121,9.50,1149.50
+2025-04-02,"Rodriguez, Figueroa and Sanchez",Printer,116,490.68,56918.88
+2025-04-15,"Flowers, Martin and Kelly",Water sampling kit,35,119.15,4170.25
+2025-09-16,Galloway-Wyatt,Lab reagent (1L),168,N/A,18345.60
+2025-06-08,"Gardner, Robinson and Lawrence",Office chair,182,422.36,76869.52
+2025-01-21,Abbott-Munoz,Toner cartridge,145,62.47,9058.15
+2025-02-25,"Gardner, Robinson and Lawrence",Copy paper (box),71,31.82,2259.22
+2025-06-11,"Flowers, Martin and Kelly",Field notebook,118,10.22,1205.96
+2025-02-15,"Walter, Edwards and Rios",Lab reagent (1L),29,121.63,3527.27
+2024-10-22,"Walter, Edwards and Rios",Lab reagent (1L),94,116.73,10972.62
+2025-05-06,Davis and Sons,Network switch,113,591.52,66841.76
+2025-03-02,Doyle Ltd,Network switch,168,730.91,122792.88
+2024-11-14,Williams and Sons,Water sampling kit,68,146.00,9928.00
+2025-01-30,Blake and Sons,Printer,31,576.60,17874.60
+2025-03-29,Perez Inc,Field notebook,189,10.47,1978.83
+2025-08-12,"Guzman, Hoffman and Baldwin",Hi-vis vest,162,11.14,1804.68
+2024-10-31,"Adams, Zuniga and Wong",Field notebook,53,12.95,686.35
+2025-07-03,"Gardner, Robinson and Lawrence",Monitor 27in,137,247.46,33902.02
+2025-07-21,Garcia-James,Monitor 27in,181,250.23,45291.63
+2025-09-13,Davis and Sons,Printer,132,692.02,91346.64
+2024-10-31,Garcia-James,Safety gloves (pair),193,7.50,1447.50
+2024-12-07,"Henderson, Ramirez and Lewis",Printer,168,219.79,36924.72
+2025-02-04,"Walter, Edwards and Rios",Safety gloves (pair),183,4.25,777.75
+2024-12-12,"Adams, Zuniga and Wong",Printer,174,365.99,63682.26
+2025-04-11,Williams and Sons,Cleaning supplies,69,51.55,3556.95
+2024-11-17,Arnold Ltd,Toner cartridge,163,123.57,20141.91
+2025-04-07,Williams and Sons,Lab reagent (1L),192,74.52,14307.84
+2024-11-17,Morales-Jones,Water sampling kit,84,186.84,15694.56
+2025/13/01,"Mcclain, Miller and Henderson",Water sampling kit,163,201.23,32800.49
+2025-05-08,Blake and Sons,Field notebook,137,8.37,1146.69
+2025-03-16,"Walter, Edwards and Rios",Network switch,143,369.34,52815.62
+2025-06-06,Blair PLC,Lab reagent (1L),148,50.90,7533.20
+2024-10-24,Davis and Sons,Air filter,175,77.17,13504.75
+2024-12-20,Williams and Sons,Cleaning supplies,118,13.03,1537.54
+2025-05-08,Blake and Sons,Water sampling kit,1,258.57,258.57
+2025-03-04,"Gardner, Robinson and Lawrence",Network switch,34,819.86,27875.24
+2025-04-03,Garcia-James,Printer,71,201.34,14295.14
+2025-08-29,"Gardner, Robinson and Lawrence",Toner cartridge,96,113.16,10863.36
+2025-09-24,"Walter, Edwards and Rios",Copy paper (box),102,38.64,3941.28
+2025-09-26,Davis and Sons,Hard hat,110,31.39,3452.90
+2024-12-07,"Adams, Zuniga and Wong",Copy paper (box),55,36.11,1986.05
+2024-10-05,"Rodriguez, Figueroa and Sanchez",Hard hat,133,32.00,4256.00
+2025-05-05,Perez Inc,Network switch,88,775.63,68255.44
+2025-04-15,"Mcclain, Miller and Henderson",Safety gloves (pair),123,2.50,307.50
+2025-04-07,Abbott-Munoz,Network switch,27,290.18,7834.86
+2024-12-08,Gray-Mayo,Safety gloves (pair),98,7.41,726.18
+2025-07-16,"Rodriguez, Figueroa and Sanchez",Cleaning supplies,37,16.31,603.47
+2025-03-29,Morales-Jones,Hi-vis vest,167,7.97,1330.99
+2025-04-29,"Reid, Ferguson and Sanchez",Hard hat,161,33.71,5427.31
+2024-11-14,Davis and Sons,Cleaning supplies,114,66.18,7544.52
+2025-04-15,Dudley Group,Safety gloves (pair),193,2.86,551.98
+2025-02-04,Garcia-James,Office chair,81,404.79,32787.99
+2025-08-04,"Reid, Ferguson and Sanchez",Cleaning supplies,22,27.63,607.86
+2025-09-19,"Rodriguez, Figueroa and Sanchez",Network switch,156,413.75,64545.00
+2025-01-14,James Group,Printer,169,631.70,106757.30
+2025-04-19,Abbott-Munoz,Hi-vis vest,131,8.26,1082.06
+2025-01-31,Galloway-Wyatt,Cleaning supplies,14,61.38,859.32
+2025-08-23,"Reid, Ferguson and Sanchez",Office chair,29,206.79,5996.91
+2024-10-07,Dudley Group,Toner cartridge,136,131.10,17829.60
+2025-07-19,"Mcclure, Ward and Lee",Air filter,82,29.90,2451.80
+2025-05-30,"Walter, Edwards and Rios",Monitor 27in,140,343.91,48147.40
+2024-10-08,Garcia-James,Toner cartridge,5,106.99,534.95
+2025-04-22,James Group,Hard hat,11,38.06,418.66
+2025-05-01,"Mcclure, Ward and Lee",Laptop,161,1469.52,236592.72
+2025-07-02,"Flowers, Martin and Kelly",Network switch,103,276.05,28433.15
+2025-03-08,"Mcclain, Miller and Henderson",Hi-vis vest,40,9.33,373.20
+2024-12-19,"Flowers, Martin and Kelly",Lab reagent (1L),53,185.89,9852.17
+2025-08-29,"Watts, Robinson and Nguyen",Monitor 27in,101,320.74,32394.74
+2025-05-12,Morales-Jones,Cleaning supplies,17,31.54,536.18
+2024-11-14,"Mcclure, Ward and Lee",Printer,62,181.85,11274.70
+2024-10-29,Abbott-Munoz,Toner cartridge,117,108.98,12750.66
+2024-12-29,Davis and Sons,Cleaning supplies,190,53.46,10157.40
+2031-03-17,"Gardner, Robinson and Lawrence",Copy paper (box),182,30.33,5520.06
+2025-02-10,"Gardner, Robinson and Lawrence",Water sampling kit,89,176.53,15711.17
+2025-02-15,Morales-Jones,Monitor 27in,33,359.95,11878.35
+2024-10-16,Blair PLC,Air filter,31,77.86,2413.66
+2024-11-02,Garcia-James,Field notebook,110,6.99,768.90
+2025-06-12,Williams and Sons,Network switch,148,646.72,95714.56
+2025-07-18,"Gardner, Robinson and Lawrence",Lab reagent (1L),93,38.87,3614.91
+2024-11-22,"Adams, Zuniga and Wong",Monitor 27in,41,241.23,9890.43
+2025-06-18,"Rodriguez, Figueroa and Sanchez",Cleaning supplies,186,19.27,3584.22
+2025-05-30,Dudley Group,Copy paper (box),4,32.16,128.64
+2024-10-19,"Flowers, Martin and Kelly",Office chair,39,184.43,7192.77
+2025-05-03,"Henderson, Ramirez and Lewis",Field notebook,183,12.15,2223.45
+2025-03-13,Garcia-James,Monitor 27in,64,279.90,17913.60
+2024-12-01,James Group,Printer,20,464.34,9286.80
+2025-06-22,Doyle Ltd,Cleaning supplies,14,23.30,326.20
+2025-02-22,"Walter, Edwards and Rios",Office chair,18,435.72,7842.96
+2025-07-11,Williams and Sons,Printer,80,330.02,26401.60
+2025-07-16,Abbott-Munoz,Copy paper (box),95,31.41,2983.95
+2025-04-07,"Adams, Zuniga and Wong",Network switch,160,384.96,61593.60
+2025-07-07,"Walter, Edwards and Rios",Water sampling kit,198,220.78,43714.44
+2025-04-28,"Rodriguez, Figueroa and Sanchez",Field notebook,63,5.66,356.58
+2025-09-21,"Rodriguez, Figueroa and Sanchez",Hard hat,139,23.66,3288.74
+2025-04-11,Morales-Jones,Monitor 27in,1,362.14,362.14
+2025-06-29,"Henderson, Ramirez and Lewis",Network switch,79,290.69,22964.51
+2024-12-12,Perez Inc,Office chair,126,466.03,58719.78
+2025-01-27,James Group,Laptop,24,700.49,16811.76
+2025-05-23,Morales-Jones,Office chair,180,442.41,79633.80
+2024-12-08,Gray-Mayo,Toner cartridge,149,67.65,10102.45
+2025-07-18,Doyle Ltd,Printer,101,191.16,19307.16
+2025-01-30,Abbott-Munoz,Office chair,170,467.12,79410.40
+2025-04-20,Perez Inc,Laptop,81,1714.95,138910.95
+2025-05-20,Garcia-James,Printer,189,329.44,62264.16
+2025-08-23,"Walter, Edwards and Rios",Laptop,179,1735.70,310690.30
+2024-11-24,"Gardner, Robinson and Lawrence",Field notebook,150,5.20,780.00
+2024-12-01,"Flowers, Martin and Kelly",Water sampling kit,120,139.96,16795.20
+2025-03-07,Williams and Sons,Monitor 27in,198,229.83,45506.34
+2025-09-17,Abbott-Munoz,Laptop,31,753.98,23373.38
+2024-10-21,Blake and Sons,Printer,181,533.28,96523.68
+2025-09-30,"Henderson, Ramirez and Lewis",Printer,84,231.58,19452.72
+2025-09-12,Abbott-Munoz,Monitor 27in,102,303.23,30929.46
+2025-04-26,Williams and Sons,Laptop,45,685.74,30858.30
+2024-11-18,Williams and Sons,Lab reagent (1L),192,118.02,22659.84
+2024-11-01,"Walter, Edwards and Rios",Toner cartridge,36,69.72,2509.92
+2024-12-12,"Mcclain, Miller and Henderson",Cleaning supplies,39,69.23,2699.97
+2024-11-13,"Adams, Zuniga and Wong",Cleaning supplies,162,71.07,11513.34
+2024-11-08,"Rodriguez, Figueroa and Sanchez",Hi-vis vest,67,17.01,1139.67
+2025-05-16,"Guzman, Hoffman and Baldwin",Toner cartridge,51,132.20,6742.20
+2025-05-25,Doyle Ltd,Toner cartridge,85,69.80,5933.00
+2025-04-21,Galloway-Wyatt,Safety gloves (pair),147,5.03,739.41
+2024-12-28,Dudley Group,Copy paper (box),98,39.61,3881.78
+2025-05-17,"Guzman, Hoffman and Baldwin",Hard hat,48,21.87,1049.76
+2025-02-03,Gray-Mayo,Copy paper (box),158,38.53,6087.74
+2025-07-09,Galloway-Wyatt,Laptop,128,1123.79,143845.12
+2024-12-10,"Mcclure, Ward and Lee",Copy paper (box),23,32.76,753.48
+2025-06-27,"Henderson, Ramirez and Lewis",Hard hat,165,37.12,6124.80
+2025-04-14,Perez Inc,Cleaning supplies,140,62.08,8691.20
+2025-06-06,Dudley Group,Monitor 27in,123,310.68,38213.64
+2025-04-17,Garcia-James,Air filter,145,57.68,8363.60
+2025-01-21,"Rodriguez, Figueroa and Sanchez",Safety gloves (pair),7,12 pcs,29.61
+2025-05-30,James Group,Air filter,200,41.07,8214.00
+2025-01-28,"Gardner, Robinson and Lawrence",Monitor 27in,197,320.16,63071.52
+2025-02-14,"Flowers, Martin and Kelly",Toner cartridge,64,112.55,7203.20
+2025-01-21,"Adams, Zuniga and Wong",Printer,189,180.75,34161.75
+2024-12-28,"Gardner, Robinson and Lawrence",Printer,100,345.14,34514.00
+2025-09-23,Dudley Group,Hard hat,152,22.95,3488.40
+2025-09-24,Dudley Group,Air filter,152,22.12,3362.24
+2025-01-05,Galloway-Wyatt,Hi-vis vest,145,7.71,1117.95
+2024-10-20,"Mcclain, Miller and Henderson",Lab reagent (1L),80,58.09,4647.20
+2024-10-11,James Group,Copy paper (box),60,38.23,2293.80
+2025-08-11,Blake and Sons,Water sampling kit,1,143.05,143.05
+2024-12-30,Blair PLC,Field notebook,34,7.75,263.50
+2025-09-26,"Guzman, Hoffman and Baldwin",Copy paper (box),6,30.51,183.06
+2025-04-05,"Mcclain, Miller and Henderson",Field notebook,29,13.31,385.99
+2025-04-21,"Adams, Zuniga and Wong",Monitor 27in,181,406.06,73496.86
+2024-12-09,"Gardner, Robinson and Lawrence",Toner cartridge,87,84.14,7320.18
+2025-06-07,Gray-Mayo,Network switch,112,758.45,84946.40
+2025-07-15,Perez Inc,Monitor 27in,45,349.72,15737.40
+2025-01-23,"Watts, Robinson and Nguyen",Air filter,158,79.02,
+2025-09-18,Abbott-Munoz,Hi-vis vest,45,10.54,474.30
+2025-09-25,"Adams, Zuniga and Wong",Safety gloves (pair),46,7.10,326.60
+2024-10-17,"Gardner, Robinson and Lawrence",Office chair,198,467.47,92559.06
+2025-08-10,"Henderson, Ramirez and Lewis",Hi-vis vest,82,17.05,1398.10
+2025-06-12,"Guzman, Hoffman and Baldwin",Cleaning supplies,145,18.56,2691.20
+2025-03-27,Blair PLC,Monitor 27in,191,,37945.97
+2024-11-15,Perez Inc,Safety gloves (pair),163,8.20,1336.60
+2025-03-21,Williams and Sons,Cleaning supplies,164,57.95,9503.80
+2025-09-20,"Mcclain, Miller and Henderson", ,68,31.56,2146.08
+2024-10-01,Doyle Ltd,Monitor 27in,66,368.88,24346.08
+2024-12-25,"Mcclure, Ward and Lee",Office chair,113,383.73,43361.49
+2025-04-11,Davis and Sons,Water sampling kit,97,146.47,14207.59
+2025-07-23,Gray-Mayo,Printer,123,583.80,71807.40
+2025-05-20,"Mcclain, Miller and Henderson",Field notebook,176,6.48,1140.48
+2025-03-13,Garcia-James,Field notebook,9,7.24,65.16
+2025-04-11,"Gardner, Robinson and Lawrence",Toner cartridge,19,87.34,1659.46
+2024-11-17,Blair PLC,Network switch,20,591.99,11839.80
+2025-09-26,"Rodriguez, Figueroa and Sanchez",Hi-vis vest,158,16.72,2641.76
+2024-10-03,Perez Inc,Water sampling kit,152,160.17,24345.84
+2025-01-06,"Mcclure, Ward and Lee",Copy paper (box),26,33.63,874.38
+2025-07-04,Garcia-James,Network switch,142,710.99,100960.58
+2024-11-19,Doyle Ltd,Cleaning supplies,73,30.74,2244.02
+2025-06-09,"Guzman, Hoffman and Baldwin",Office chair,147,317.88,46728.36
+2024-11-14,Abbott-Munoz,Copy paper (box),93,28.06,2609.58
+2025-06-03,Blake and Sons,Printer,170,493.80,83946.00
+2025-08-23,Abbott-Munoz,Toner cartridge,7,76.56,535.92
+2025-03-07,Arnold Ltd,Toner cartridge,122,127.50,15555.00
+2025-02-13,"Mcclain, Miller and Henderson",Water sampling kit,126,241.60,30441.60
+2025-04-08,Arnold Ltd,Cleaning supplies,140,36.41,5097.40
+2025-02-12,Williams and Sons,Monitor 27in,48,286.99,13775.52
+2025-02-15,"Adams, Zuniga and Wong",Water sampling kit,68,124.59,8472.12
+2025-09-07,Davis and Sons,Copy paper (box),39,40.79,1590.81
+2025-07-05,"Mcclure, Ward and Lee",Toner cartridge,172,87.50,15050.00
+2024-11-01,Arnold Ltd.,Field notebook,151,6.50,981.50
+2025-07-02,"Watts, Robinson and Nguyen",Printer,134,380.25,50953.50
+2025-01-29,Galloway-Wyatt,Printer,122,464.99,56728.78
+2024-10-18,James Group,Laptop,21,1104.03,23184.63
+2025-09-12,"Reid, Ferguson and Sanchez",Hi-vis vest,133,15.61,2076.13
+2025-05-18,"Gardner, Robinson and Lawrence",Safety gloves (pair),31,8.64,267.84
+2024-12-04,Doyle Ltd,Safety gloves (pair),55,7.66,421.30
+2025-05-11,Blake and Sons,Office chair,21,475.78,9991.38
+2025-08-01,Garcia-James,Printer,161,231.33,37244.13
+2024-11-04,"Mcclain, Miller and Henderson",Monitor 27in,187,399.40,74687.80
+2025-03-16,Garcia-James,Office chair,143,263.05,37616.15
+2024-10-07,Perez Inc,Lab reagent (1L),118,176.75,20856.50
+2025-05-03,Davis and Sons,Hi-vis vest,151,12.27,1852.77
+2025-07-29,"Adams, Zuniga and Wong",Office chair,39,173.35,6760.65
+2025-07-16,"Walter, Edwards and Rios",Field notebook,26,14.17,368.42
+2025-03-26,"Mcclure, Ward and Lee",Toner cartridge,74,129.40,9575.60
+2025-07-20,"Reid, Ferguson and Sanchez",Laptop,99,1403.01,138897.99
+2025-04-25,"Guzman, Hoffman and Baldwin",Water sampling kit,10,115.13,1151.30
+2025-04-24,Doyle Ltd,Hi-vis vest,156,14.17,2210.52
+2024-10-26,Morales-Jones,Office chair,85,368.58,31329.30
+2024-10-11,Blair PLC,Water sampling kit,69,241.98,16696.62
+2025-06-09,Perez Inc,Printer,78,321.02,25039.56
+2025-01-25,"Guzman, Hoffman and Baldwin",Cleaning supplies,26,73.27,1905.02
+2025-03-14,Garcia-James,Laptop,191,1159.58,221479.78
+2024-11-15,Blake and Sons,Network switch,107,631.39,67558.73
+2025-04-27,Morales-Jones,Water sampling kit,55,244.85,13466.75
+2025-04-10,Doyle Ltd,Water sampling kit,195,175.39,34201.05
+2025-09-29,James Group,Lab reagent (1L),41,40.50,1660.50
+2025-06-26,"Adams, Zuniga and Wong",Office chair,35,400.99,14034.65
+2025-01-11,Doyle Ltd,Copy paper (box),45,31.28,1407.60
+2025-04-03,Perez Inc,Hard hat,9,26.41,237.69
+2025-05-26,James Group,Hard hat,71,24.21,1718.91
+2030-12-24,"Rodriguez, Figueroa and Sanchez",Office chair,163,452.31,73726.53
+2025-05-17,"Gardner, Robinson and Lawrence",Hard hat,96,27.22,2613.12
+2025-03-29,Dudley Group,Printer,122,472.78,57679.16
+2025-09-18,"Mcclain, Miller and Henderson",Safety gloves (pair),67,7.24,485.08
+2024-12-23,"Adams, Zuniga and Wong",Laptop,8,1094.55,8756.40
+2025-08-28,"Henderson, Ramirez and Lewis",Field notebook,55,13.43,738.65
+2025-04-28,James Group,Cleaning supplies,53,28.95,1534.35
+2025-09-15,"Rodriguez, Figueroa and Sanchez",Copy paper (box),200,44.44,8888.00
+2025-08-04,"Rodriguez, Figueroa and Sanchez",Water sampling kit,34,198.29,6741.86
+2025-03-06,Perez Inc,Hard hat,65,30.21,1963.65
+2025-04-11,Dudley Group,Network switch,165,407.26,67197.90
+2025-03-04,"Watts, Robinson and Nguyen",Water sampling kit,65,123.19,8007.35
+2024-11-22,"Rodriguez, Figueroa and Sanchez",Lab reagent (1L),160,93.54,14966.40
+2025-04-10,"Flowers, Martin and Kelly",Lab reagent (1L),170,184.64,31388.80
+2025-03-02,"Watts, Robinson and Nguyen",Cleaning supplies,153,50.37,7706.61
+2025-02-19,Gray-Mayo,Toner cartridge,124,65.11,8073.64
+2025-09-30,Gray-Mayo,Monitor 27in,12 pcs,242.68,17230.28
+2025-02-01,Doyle Ltd,Laptop,49,822.42,40298.58
+2025-03-13,"Watts, Robinson and Nguyen",Field notebook,154,8.45,1301.30
+2025-06-12,Abbott-Munoz,Safety gloves (pair),185,2.18,403.30
+2024-10-19,"Adams, Zuniga and Wong",Laptop,108,1115.29,120451.32
+2025-03-25,Morales-Jones,Network switch,147,774.89,113908.83
+2025-08-23,Galloway-Wyatt,Network switch,57,686.70,39141.90
+2025-03-03,"Gardner, Robinson and Lawrence",Air filter,N/A,46.89,8065.08
+2025-01-01,Abbott-Munoz,Printer,169,632.07,106819.83
+2025-02-10,Morales-Jones,Toner cartridge,121,70.24,8499.04
+2025-01-02,"Watts, Robinson and Nguyen",Field notebook,144,12.39,1784.16
+2025-01-22,Dudley Group,Air filter,86,69.08,5940.88
+2025-05-04,Blair PLC,Hard hat,191,36.79,7026.89
+2025-05-26,Davis and Sons,Monitor 27in,67,320.54,21476.18
+2025-07-26,"Adams, Zuniga and Wong",Water sampling kit,14,236.62,3312.68
+2025-01-08,James Group,Hi-vis vest,19,11.67,221.73
+2025-03-02,"Mcclure, Ward and Lee",Toner cartridge,175,90.53,15842.75
+2025-01-11,Blair PLC,Copy paper (box),39,30.34,1183.26
+2025-05-23,"Guzman, Hoffman and Baldwin",Office chair,146,441.42,64447.32
+2024-11-11,Galloway-Wyatt,Monitor 27in,184,223.29,41085.36
+2025-03-10,Gray-Mayo,Monitor 27in,162,416.79,67519.98
+2025-01-16,"Walter, Edwards and Rios",Copy paper (box),2,35.68,71.36
+2024-12-21,Galloway-Wyatt,Field notebook,44,10.34,454.96
+2024-12-06,"Reid, Ferguson and Sanchez",Field notebook,196,12.58,2465.68
+2025-05-08,Galloway-Wyatt,Office chair,163,274.59,44758.17
+2024-11-02,Garcia-James,Field notebook,110,6.99,768.90
+2025-06-29,Blake and Sons,Monitor 27in,4,394.08,1576.32
+2025-02-05,"Henderson, Ramirez and Lewis",Copy paper (box),174,28.07,4884.18
+2024-11-22,Arnold Ltd,Network switch,89,432.22,38467.58
+2024-11-03,Doyle Ltd,Lab reagent (1L),151,78.98,11925.98
+2025-06-24,"Reid, Ferguson and Sanchez",Laptop,75,1174.32,88074.00
+2025-09-17,"Guzman, Hoffman and Baldwin",Lab reagent (1L),87,99.39,8646.93
+2025-01-05,"Gardner, Robinson and Lawrence",Monitor 27in,126,266.22,33543.72
+2025-01-23,Morales-Jones,Air filter,104,21.43,2228.72
+2025-07-29,James Group,Safety gloves (pair),55,7.14,392.70
+2025-08-30,Doyle Ltd,Safety gloves (pair),32,4.57,146.24
+2025-07-01,"Reid, Ferguson and Sanchez",Office chair,164,212.08,34781.12
+2025-09-04,Davis and Sons,Copy paper (box),153,44.91,6871.23
+2024-11-29,"Mcclure, Ward and Lee",Cleaning supplies,6,15.04,90.24
+2025-02-07,Galloway-Wyatt,Water sampling kit,98,106.63,10449.74
+2025-09-17,Gray-Mayo,Network switch,40,359.74,14392.09
+2024-11-21,"Watts, Robinson and Nguyen",Copy paper (box),78,TBD,2741.70
+2025-09-24,"Guzman, Hoffman and Baldwin",Lab reagent (1L),70,129.65,9075.50
+2025-08-13,Davis and Sons,Office chair,27,304.17,8212.59
+2025-06-12,Blake and Sons,Laptop,30,1552.47,46574.10
+2025-06-25,Blake and Sons,Hi-vis vest,52,15.34,797.68
+2024-12-22,Doyle Ltd,Monitor 27in,181,278.34,50379.54
+2025-09-18,Galloway-Wyatt,Lab reagent (1L),128,-175.66,-22484.48
+2025-09-09,"Mcclain, Miller and Henderson",Monitor 27in,61,180.66,11020.26
+2025-09-08,Galloway-Wyatt,Air filter,29,82.64,2396.56
+2024-11-08,Morales-Jones,Safety gloves (pair),24,7.46,179.04
+2025-08-26,"Henderson, Ramirez and Lewis",Network switch,26,835.25,21716.50
+2024-10-26,Davis and Sons,Water sampling kit,76,131.22,9972.72
+2025-02-26,Dudley Group,Printer,45,630.78,28385.10
+2024-11-29,Davis and Sons,Field notebook,174,7.44,1294.56
+2024-10-05,"Guzman, Hoffman and Baldwin",Printer,195,639.66,124733.70
+2025-04-02,Williams and Sons,Cleaning supplies,166,22.74,3774.84
+2024-11-17,Dudley Group,Hi-vis vest,69,16.54,1141.26
+2025-04-24,Arnold Ltd.,Printer,88,250.58,22051.04
+2025-09-19,Galloway-Wyatt,Water sampling kit,70,231.25,16187.50
+2024-12-25,Davis and Sons,Field notebook,108,11.14,1203.12
+2024-12-21,Davis and Sons,Safety gloves (pair),179,7.08,1267.32
+2025-07-19,"Watts, Robinson and Nguyen",Office chair,152,293.76,44651.52
+2025-04-02,"Reid, Ferguson and Sanchez",Water sampling kit,47,191.98,9023.06
+2024-12-06,Galloway-Wyatt,Copy paper (box),176,42.96,7560.96
+2025-04-29,Williams and Sons,Air filter,125,28.47,3558.75
+2025-03-10,"Rodriguez, Figueroa and Sanchez",Copy paper (box),17,32.45,551.65
+2025-07-23,Morales-Jones,Network switch,TBD,576.88,100377.12
+2025-09-08,Blair PLC,Hi-vis vest,58,17.73,1028.34
+2025-08-13,Davis and Sons,Lab reagent (1L),134,140.12,18776.08
+2025-06-04,Dudley Group,Office chair,170,381.59,64870.30
+2024-12-16,"Flowers, Martin and Kelly",Cleaning supplies,174,52.41,9119.34
+2025-08-26,"Gardner, Robinson and Lawrence",Air filter,157,24.09,3782.13
